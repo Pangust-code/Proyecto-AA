@@ -1,8 +1,18 @@
+# Claves: nunca se suben
 .env
+.env.vm
+
+# Imagenes y discos virtuales: GitHub no acepta archivos de mas de 100 MB
+*.iso
+*.vdi
+*.ova
+Ubuntu/*.zip
+
+# Archivos temporales de herramientas
+.github/modernize/
+**/project-files/
+
+# Grabaciones de clase: no se publican
+Audios/
 .venv/
 __pycache__/
-.ipynb_checkpoints/
-.pytest_cache/
-*.joblib
-mlruns/
-mlflow.db

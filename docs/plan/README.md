@@ -42,8 +42,10 @@ No necesitas las máquinas virtuales. Todo corre en tu PC con Docker.
 
 ```powershell
 git clone https://github.com/Pangust-code/Proyecto-AA.git
-cd Proyecto-AA
+cd Proyecto-AA\stock-mlops
 ```
+
+Todos los comandos de los planes se ejecutan dentro de `stock-mlops`, y las rutas de los archivos parten de ahí.
 
 **4. Crea tu archivo de claves.** Estos comandos copian la plantilla y generan claves nuevas:
 
@@ -111,7 +113,7 @@ git push -u origin mi-parte
 
 Luego abre el repositorio en GitHub, pulsa **Compare & pull request** y pide a otra persona que lo revise antes de unirlo a `main`.
 
-Antes de cada `git add`, mira `git status`: no deben aparecer `.env`, claves ni datos privados de una empresa. **El repositorio es público.** Si consiguen datos reales, no los suban sin permiso escrito de la empresa.
+`git add .` solo agrega lo que está en la carpeta donde te encuentras. Antes de cada `git add`, mira `git status`: no deben aparecer `.env`, claves ni datos privados de una empresa. **El repositorio es público.** Si consiguen datos reales, no los suban sin permiso escrito de la empresa.
 
 ## Orden de trabajo
 

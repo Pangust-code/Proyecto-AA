@@ -112,7 +112,7 @@ El proyecto se descarga de GitHub y se crea el archivo `.env`, donde van las dir
 
 ```powershell
 git clone https://github.com/Pangust-code/Proyecto-AA.git
-cd Proyecto-AA
+cd Proyecto-AA\stock-mlops
 if (!(Test-Path .env)) { copy .env.example .env }
 function Clave { [guid]::NewGuid().ToString("N") }
 (Get-Content .env) | ForEach-Object { if ($_ -match '^(\w+)=cambia_') { $n = $Matches[1]; if ($n -like '*JWT*') { "$n=$(Clave)$(Clave)" } else { "$n=$(Clave)" } } else { $_ } } | Set-Content .env -Encoding ascii
@@ -406,7 +406,7 @@ mlops@vm2-retrain:~$ ping -c 4 192.168.50.30
 
 ### 4.1 Copiar el proyecto
 
-En Windows preparamos una configuración con las IP de las máquinas y copiamos la carpeta a las tres. En este montaje la carpeta se llamaba `stock-mlops`; si clonaste el repositorio, se llama `Proyecto-AA` y hay que cambiar el nombre en estos comandos y en los de la sección 4.2:
+En Windows preparamos una configuración con las IP de las máquinas y copiamos la carpeta a las tres. Los comandos se ejecutan dentro de `stock-mlops`:
 
 ```powershell
 (Get-Content .env) -replace '^IP_DATOS=.*','IP_DATOS=192.168.50.10' -replace '^IP_RETRAIN=.*','IP_RETRAIN=192.168.50.20' -replace '^IP_PREDICCION=.*','IP_PREDICCION=192.168.50.30' | Set-Content .env.vm -Encoding ascii

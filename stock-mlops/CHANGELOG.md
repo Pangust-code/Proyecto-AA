@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (30 de diciembre de 2026)
+- El repositorio pasa a tener toda la carpeta del proyecto: el código queda en `stock-mlops` y la documentación en `docs`.
+- Se agrega el proyecto de GNS3 y la referencia a la imagen de Ubuntu Server.
+
 ## 0.2.0 (30 de diciembre de 2026)
 - Guía completa del montaje, con capturas y los problemas resueltos.
 - Plan de trabajo paso a paso para cada integrante.

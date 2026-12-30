@@ -29,8 +29,8 @@ En cada máquina, descarga el repositorio y reutiliza las claves que ya tenía:
 
 ```bash
 git clone https://github.com/Pangust-code/Proyecto-AA.git ~/proyecto-aa
-cp ~/stock-mlops/.env ~/proyecto-aa/.env
-cd ~/proyecto-aa
+cp ~/stock-mlops/.env ~/proyecto-aa/stock-mlops/.env
+cd ~/proyecto-aa/stock-mlops
 ```
 
 Después enciende cada servicio desde la carpeta nueva, en este orden:
