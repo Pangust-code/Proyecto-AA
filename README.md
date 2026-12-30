@@ -12,6 +12,7 @@ El sistema predice cuántas unidades de cada producto conviene tener, vuelve a e
 |---|---|
 | Saber qué me toca hacer | [Plan de trabajo del equipo](docs/plan/README.md) |
 | Ver cómo se montó todo, con capturas | [Cómo se realizó](docs/como-se-realizo.md) |
+| Leer el informe para entregar (Word, APA 7) | [Informe del montaje](docs/informe/informe-del-montaje.docx) |
 | Encenderlo ya en mi PC | [Arranque rápido](#arranque-rápido-en-una-sola-pc) |
 | Ver qué cambió | [Changelog](CHANGELOG.md) |
 
