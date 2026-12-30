@@ -1,0 +1,1921 @@
+fecha,producto,categoria,precio,promocion,unidades
+2026-02-05,Aceite de oliva,Alimentos,8.5,0,61
+2026-02-05,Arroz 5kg,Alimentos,6.0,0,88
+2026-02-05,Cafe molido,Alimentos,4.2,0,57
+2026-02-05,Detergente,Limpieza,5.0,0,33
+2026-02-05,Jabon,Limpieza,1.2,0,48
+2026-02-05,Sarten,Hogar,22.0,0,3
+2026-02-05,Olla grande,Hogar,35.0,0,1
+2026-02-05,Licuadora,Electro,51.0,1,2
+2026-02-06,Aceite de oliva,Alimentos,8.5,0,64
+2026-02-06,Arroz 5kg,Alimentos,6.0,0,83
+2026-02-06,Cafe molido,Alimentos,3.57,1,65
+2026-02-06,Detergente,Limpieza,5.0,0,28
+2026-02-06,Jabon,Limpieza,1.2,0,42
+2026-02-06,Sarten,Hogar,22.0,0,4
+2026-02-06,Olla grande,Hogar,35.0,0,1
+2026-02-06,Licuadora,Electro,60.0,0,0
+2026-02-07,Aceite de oliva,Alimentos,8.5,0,82
+2026-02-07,Arroz 5kg,Alimentos,6.0,0,133
+2026-02-07,Cafe molido,Alimentos,4.2,0,71
+2026-02-07,Detergente,Limpieza,5.0,0,34
+2026-02-07,Jabon,Limpieza,1.2,0,44
+2026-02-07,Sarten,Hogar,22.0,0,3
+2026-02-07,Olla grande,Hogar,35.0,0,0
+2026-02-07,Licuadora,Electro,51.0,1,3
+2026-02-08,Aceite de oliva,Alimentos,8.5,0,74
+2026-02-08,Arroz 5kg,Alimentos,6.0,0,109
+2026-02-08,Cafe molido,Alimentos,4.2,0,67
+2026-02-08,Detergente,Limpieza,5.0,0,34
+2026-02-08,Jabon,Limpieza,1.2,0,50
+2026-02-08,Sarten,Hogar,22.0,0,6
+2026-02-08,Olla grande,Hogar,35.0,0,3
+2026-02-08,Licuadora,Electro,60.0,0,1
+2026-02-09,Aceite de oliva,Alimentos,7.22,1,99
+2026-02-09,Arroz 5kg,Alimentos,6.0,0,95
+2026-02-09,Cafe molido,Alimentos,4.2,0,53
+2026-02-09,Detergente,Limpieza,5.0,0,21
+2026-02-09,Jabon,Limpieza,1.2,0,47
+2026-02-09,Sarten,Hogar,18.7,1,2
+2026-02-09,Olla grande,Hogar,35.0,0,3
+2026-02-09,Licuadora,Electro,60.0,0,3
+2026-02-10,Aceite de oliva,Alimentos,8.5,0,46
+2026-02-10,Arroz 5kg,Alimentos,5.1,1,133
+2026-02-10,Cafe molido,Alimentos,4.2,0,49
+2026-02-10,Detergente,Limpieza,5.0,0,27
+2026-02-10,Jabon,Limpieza,1.2,0,39
+2026-02-10,Sarten,Hogar,22.0,0,6
+2026-02-10,Olla grande,Hogar,35.0,0,0
+2026-02-10,Licuadora,Electro,51.0,1,0
+2026-02-11,Aceite de oliva,Alimentos,7.22,1,93
+2026-02-11,Arroz 5kg,Alimentos,6.0,0,94
+2026-02-11,Cafe molido,Alimentos,4.2,0,42
+2026-02-11,Detergente,Limpieza,5.0,0,11
+2026-02-11,Jabon,Limpieza,1.2,0,44
+2026-02-11,Sarten,Hogar,18.7,1,8
+2026-02-11,Olla grande,Hogar,35.0,0,0
+2026-02-11,Licuadora,Electro,60.0,0,1
+2026-02-12,Aceite de oliva,Alimentos,8.5,0,66
+2026-02-12,Arroz 5kg,Alimentos,6.0,0,86
+2026-02-12,Cafe molido,Alimentos,4.2,0,46
+2026-02-12,Detergente,Limpieza,5.0,0,34
+2026-02-12,Jabon,Limpieza,1.2,0,45
+2026-02-12,Sarten,Hogar,22.0,0,1
+2026-02-12,Olla grande,Hogar,35.0,0,0
+2026-02-12,Licuadora,Electro,60.0,0,1
+2026-02-13,Aceite de oliva,Alimentos,8.5,0,46
+2026-02-13,Arroz 5kg,Alimentos,6.0,0,84
+2026-02-13,Cafe molido,Alimentos,4.2,0,45
+2026-02-13,Detergente,Limpieza,5.0,0,22
+2026-02-13,Jabon,Limpieza,1.2,0,31
+2026-02-13,Sarten,Hogar,22.0,0,5
+2026-02-13,Olla grande,Hogar,35.0,0,0
+2026-02-13,Licuadora,Electro,60.0,0,1
+2026-02-14,Aceite de oliva,Alimentos,8.5,0,82
+2026-02-14,Arroz 5kg,Alimentos,6.0,0,131
+2026-02-14,Cafe molido,Alimentos,3.57,1,83
+2026-02-14,Detergente,Limpieza,5.0,0,38
+2026-02-14,Jabon,Limpieza,1.2,0,48
+2026-02-14,Sarten,Hogar,22.0,0,4
+2026-02-14,Olla grande,Hogar,35.0,0,3
+2026-02-14,Licuadora,Electro,60.0,0,3
+2026-02-15,Aceite de oliva,Alimentos,8.5,0,71
+2026-02-15,Arroz 5kg,Alimentos,6.0,0,104
+2026-02-15,Cafe molido,Alimentos,4.2,0,60
+2026-02-15,Detergente,Limpieza,4.25,1,40
+2026-02-15,Jabon,Limpieza,1.2,0,58
+2026-02-15,Sarten,Hogar,22.0,0,2
+2026-02-15,Olla grande,Hogar,35.0,0,3
+2026-02-15,Licuadora,Electro,60.0,0,1
+2026-02-16,Aceite de oliva,Alimentos,8.5,0,60
+2026-02-16,Arroz 5kg,Alimentos,6.0,0,88
+2026-02-16,Cafe molido,Alimentos,4.2,0,48
+2026-02-16,Detergente,Limpieza,5.0,0,19
+2026-02-16,Jabon,Limpieza,1.2,0,42
+2026-02-16,Sarten,Hogar,22.0,0,4
+2026-02-16,Olla grande,Hogar,35.0,0,1
+2026-02-16,Licuadora,Electro,60.0,0,2
+2026-02-17,Aceite de oliva,Alimentos,8.5,0,71
+2026-02-17,Arroz 5kg,Alimentos,6.0,0,85
+2026-02-17,Cafe molido,Alimentos,4.2,0,52
+2026-02-17,Detergente,Limpieza,5.0,0,31
+2026-02-17,Jabon,Limpieza,1.2,0,39
+2026-02-17,Sarten,Hogar,18.7,1,4
+2026-02-17,Olla grande,Hogar,35.0,0,5
+2026-02-17,Licuadora,Electro,60.0,0,2
+2026-02-18,Aceite de oliva,Alimentos,8.5,0,56
+2026-02-18,Arroz 5kg,Alimentos,6.0,0,99
+2026-02-18,Cafe molido,Alimentos,4.2,0,55
+2026-02-18,Detergente,Limpieza,5.0,0,34
+2026-02-18,Jabon,Limpieza,1.2,0,31
+2026-02-18,Sarten,Hogar,22.0,0,1
+2026-02-18,Olla grande,Hogar,35.0,0,1
+2026-02-18,Licuadora,Electro,51.0,1,3
+2026-02-19,Aceite de oliva,Alimentos,8.5,0,51
+2026-02-19,Arroz 5kg,Alimentos,6.0,0,82
+2026-02-19,Cafe molido,Alimentos,3.57,1,66
+2026-02-19,Detergente,Limpieza,5.0,0,27
+2026-02-19,Jabon,Limpieza,1.2,0,37
+2026-02-19,Sarten,Hogar,22.0,0,5
+2026-02-19,Olla grande,Hogar,35.0,0,3
+2026-02-19,Licuadora,Electro,60.0,0,4
+2026-02-20,Aceite de oliva,Alimentos,8.5,0,66
+2026-02-20,Arroz 5kg,Alimentos,6.0,0,70
+2026-02-20,Cafe molido,Alimentos,4.2,0,35
+2026-02-20,Detergente,Limpieza,5.0,0,27
+2026-02-20,Jabon,Limpieza,1.2,0,43
+2026-02-20,Sarten,Hogar,18.7,1,0
+2026-02-20,Olla grande,Hogar,35.0,0,2
+2026-02-20,Licuadora,Electro,60.0,0,3
+2026-02-21,Aceite de oliva,Alimentos,8.5,0,78
+2026-02-21,Arroz 5kg,Alimentos,6.0,0,121
+2026-02-21,Cafe molido,Alimentos,4.2,0,54
+2026-02-21,Detergente,Limpieza,5.0,0,37
+2026-02-21,Jabon,Limpieza,1.2,0,47
+2026-02-21,Sarten,Hogar,22.0,0,6
+2026-02-21,Olla grande,Hogar,35.0,0,6
+2026-02-21,Licuadora,Electro,60.0,0,0
+2026-02-22,Aceite de oliva,Alimentos,8.5,0,91
+2026-02-22,Arroz 5kg,Alimentos,6.0,0,119
+2026-02-22,Cafe molido,Alimentos,4.2,0,62
+2026-02-22,Detergente,Limpieza,5.0,0,27
+2026-02-22,Jabon,Limpieza,1.2,0,54
+2026-02-22,Sarten,Hogar,22.0,0,4
+2026-02-22,Olla grande,Hogar,35.0,0,4
+2026-02-22,Licuadora,Electro,60.0,0,1
+2026-02-23,Aceite de oliva,Alimentos,7.22,1,77
+2026-02-23,Arroz 5kg,Alimentos,6.0,0,102
+2026-02-23,Cafe molido,Alimentos,4.2,0,42
+2026-02-23,Detergente,Limpieza,5.0,0,29
+2026-02-23,Jabon,Limpieza,1.2,0,47
+2026-02-23,Sarten,Hogar,22.0,0,3
+2026-02-23,Olla grande,Hogar,35.0,0,0
+2026-02-23,Licuadora,Electro,60.0,0,1
+2026-02-24,Aceite de oliva,Alimentos,8.5,0,61
+2026-02-24,Arroz 5kg,Alimentos,5.1,1,98
+2026-02-24,Cafe molido,Alimentos,4.2,0,56
+2026-02-24,Detergente,Limpieza,5.0,0,26
+2026-02-24,Jabon,Limpieza,1.2,0,31
+2026-02-24,Sarten,Hogar,18.7,1,4
+2026-02-24,Olla grande,Hogar,35.0,0,1
+2026-02-24,Licuadora,Electro,60.0,0,1
+2026-02-25,Aceite de oliva,Alimentos,8.5,0,63
+2026-02-25,Arroz 5kg,Alimentos,6.0,0,94
+2026-02-25,Cafe molido,Alimentos,4.2,0,46
+2026-02-25,Detergente,Limpieza,5.0,0,34
+2026-02-25,Jabon,Limpieza,1.2,0,45
+2026-02-25,Sarten,Hogar,22.0,0,3
+2026-02-25,Olla grande,Hogar,35.0,0,4
+2026-02-25,Licuadora,Electro,60.0,0,4
+2026-02-26,Aceite de oliva,Alimentos,8.5,0,65
+2026-02-26,Arroz 5kg,Alimentos,6.0,0,81
+2026-02-26,Cafe molido,Alimentos,4.2,0,39
+2026-02-26,Detergente,Limpieza,5.0,0,28
+2026-02-26,Jabon,Limpieza,1.2,0,47
+2026-02-26,Sarten,Hogar,22.0,0,2
+2026-02-26,Olla grande,Hogar,35.0,0,0
+2026-02-26,Licuadora,Electro,60.0,0,1
+2026-02-27,Aceite de oliva,Alimentos,8.5,0,69
+2026-02-27,Arroz 5kg,Alimentos,6.0,0,83
+2026-02-27,Cafe molido,Alimentos,4.2,0,62
+2026-02-27,Detergente,Limpieza,5.0,0,24
+2026-02-27,Jabon,Limpieza,1.2,0,35
+2026-02-27,Sarten,Hogar,22.0,0,2
+2026-02-27,Olla grande,Hogar,35.0,0,1
+2026-02-27,Licuadora,Electro,60.0,0,3
+2026-02-28,Aceite de oliva,Alimentos,8.5,0,79
+2026-02-28,Arroz 5kg,Alimentos,6.0,0,93
+2026-02-28,Cafe molido,Alimentos,4.2,0,65
+2026-02-28,Detergente,Limpieza,5.0,0,31
+2026-02-28,Jabon,Limpieza,1.2,0,63
+2026-02-28,Sarten,Hogar,22.0,0,3
+2026-02-28,Olla grande,Hogar,35.0,0,0
+2026-02-28,Licuadora,Electro,60.0,0,2
+2026-03-01,Aceite de oliva,Alimentos,8.5,0,82
+2026-03-01,Arroz 5kg,Alimentos,5.1,1,166
+2026-03-01,Cafe molido,Alimentos,4.2,0,62
+2026-03-01,Detergente,Limpieza,5.0,0,31
+2026-03-01,Jabon,Limpieza,1.2,0,43
+2026-03-01,Sarten,Hogar,22.0,0,4
+2026-03-01,Olla grande,Hogar,35.0,0,1
+2026-03-01,Licuadora,Electro,60.0,0,3
+2026-03-02,Aceite de oliva,Alimentos,8.5,0,64
+2026-03-02,Arroz 5kg,Alimentos,5.1,1,121
+2026-03-02,Cafe molido,Alimentos,4.2,0,45
+2026-03-02,Detergente,Limpieza,5.0,0,29
+2026-03-02,Jabon,Limpieza,1.2,0,44
+2026-03-02,Sarten,Hogar,22.0,0,3
+2026-03-02,Olla grande,Hogar,35.0,0,1
+2026-03-02,Licuadora,Electro,60.0,0,0
+2026-03-03,Aceite de oliva,Alimentos,8.5,0,61
+2026-03-03,Arroz 5kg,Alimentos,6.0,0,83
+2026-03-03,Cafe molido,Alimentos,4.2,0,54
+2026-03-03,Detergente,Limpieza,5.0,0,19
+2026-03-03,Jabon,Limpieza,1.2,0,35
+2026-03-03,Sarten,Hogar,22.0,0,3
+2026-03-03,Olla grande,Hogar,35.0,0,1
+2026-03-03,Licuadora,Electro,60.0,0,2
+2026-03-04,Aceite de oliva,Alimentos,8.5,0,69
+2026-03-04,Arroz 5kg,Alimentos,6.0,0,86
+2026-03-04,Cafe molido,Alimentos,4.2,0,51
+2026-03-04,Detergente,Limpieza,5.0,0,32
+2026-03-04,Jabon,Limpieza,1.2,0,38
+2026-03-04,Sarten,Hogar,22.0,0,5
+2026-03-04,Olla grande,Hogar,35.0,0,1
+2026-03-04,Licuadora,Electro,60.0,0,3
+2026-03-05,Aceite de oliva,Alimentos,8.5,0,73
+2026-03-05,Arroz 5kg,Alimentos,6.0,0,92
+2026-03-05,Cafe molido,Alimentos,4.2,0,46
+2026-03-05,Detergente,Limpieza,5.0,0,33
+2026-03-05,Jabon,Limpieza,1.2,0,47
+2026-03-05,Sarten,Hogar,22.0,0,3
+2026-03-05,Olla grande,Hogar,35.0,0,0
+2026-03-05,Licuadora,Electro,60.0,0,0
+2026-03-06,Aceite de oliva,Alimentos,8.5,0,49
+2026-03-06,Arroz 5kg,Alimentos,6.0,0,91
+2026-03-06,Cafe molido,Alimentos,4.2,0,43
+2026-03-06,Detergente,Limpieza,5.0,0,26
+2026-03-06,Jabon,Limpieza,1.2,0,37
+2026-03-06,Sarten,Hogar,22.0,0,5
+2026-03-06,Olla grande,Hogar,35.0,0,0
+2026-03-06,Licuadora,Electro,60.0,0,1
+2026-03-07,Aceite de oliva,Alimentos,7.22,1,113
+2026-03-07,Arroz 5kg,Alimentos,6.0,0,101
+2026-03-07,Cafe molido,Alimentos,4.2,0,69
+2026-03-07,Detergente,Limpieza,5.0,0,38
+2026-03-07,Jabon,Limpieza,1.2,0,48
+2026-03-07,Sarten,Hogar,22.0,0,4
+2026-03-07,Olla grande,Hogar,29.75,1,5
+2026-03-07,Licuadora,Electro,60.0,0,1
+2026-03-08,Aceite de oliva,Alimentos,8.5,0,95
+2026-03-08,Arroz 5kg,Alimentos,6.0,0,134
+2026-03-08,Cafe molido,Alimentos,3.57,1,103
+2026-03-08,Detergente,Limpieza,5.0,0,43
+2026-03-08,Jabon,Limpieza,1.2,0,52
+2026-03-08,Sarten,Hogar,22.0,0,5
+2026-03-08,Olla grande,Hogar,35.0,0,1
+2026-03-08,Licuadora,Electro,51.0,1,2
+2026-03-09,Aceite de oliva,Alimentos,8.5,0,71
+2026-03-09,Arroz 5kg,Alimentos,6.0,0,87
+2026-03-09,Cafe molido,Alimentos,4.2,0,38
+2026-03-09,Detergente,Limpieza,5.0,0,16
+2026-03-09,Jabon,Limpieza,1.2,0,33
+2026-03-09,Sarten,Hogar,22.0,0,6
+2026-03-09,Olla grande,Hogar,35.0,0,2
+2026-03-09,Licuadora,Electro,60.0,0,3
+2026-03-10,Aceite de oliva,Alimentos,8.5,0,69
+2026-03-10,Arroz 5kg,Alimentos,6.0,0,92
+2026-03-10,Cafe molido,Alimentos,4.2,0,30
+2026-03-10,Detergente,Limpieza,5.0,0,22
+2026-03-10,Jabon,Limpieza,1.2,0,39
+2026-03-10,Sarten,Hogar,22.0,0,5
+2026-03-10,Olla grande,Hogar,35.0,0,2
+2026-03-10,Licuadora,Electro,60.0,0,3
+2026-03-11,Aceite de oliva,Alimentos,8.5,0,52
+2026-03-11,Arroz 5kg,Alimentos,6.0,0,78
+2026-03-11,Cafe molido,Alimentos,4.2,0,42
+2026-03-11,Detergente,Limpieza,5.0,0,31
+2026-03-11,Jabon,Limpieza,1.2,0,30
+2026-03-11,Sarten,Hogar,18.7,1,5
+2026-03-11,Olla grande,Hogar,35.0,0,2
+2026-03-11,Licuadora,Electro,60.0,0,2
+2026-03-12,Aceite de oliva,Alimentos,8.5,0,63
+2026-03-12,Arroz 5kg,Alimentos,6.0,0,86
+2026-03-12,Cafe molido,Alimentos,4.2,0,33
+2026-03-12,Detergente,Limpieza,5.0,0,24
+2026-03-12,Jabon,Limpieza,1.2,0,50
+2026-03-12,Sarten,Hogar,22.0,0,0
+2026-03-12,Olla grande,Hogar,35.0,0,0
+2026-03-12,Licuadora,Electro,51.0,1,4
+2026-03-13,Aceite de oliva,Alimentos,8.5,0,60
+2026-03-13,Arroz 5kg,Alimentos,6.0,0,78
+2026-03-13,Cafe molido,Alimentos,4.2,0,53
+2026-03-13,Detergente,Limpieza,5.0,0,33
+2026-03-13,Jabon,Limpieza,1.02,1,53
+2026-03-13,Sarten,Hogar,22.0,0,2
+2026-03-13,Olla grande,Hogar,35.0,0,3
+2026-03-13,Licuadora,Electro,60.0,0,1
+2026-03-14,Aceite de oliva,Alimentos,8.5,0,88
+2026-03-14,Arroz 5kg,Alimentos,6.0,0,138
+2026-03-14,Cafe molido,Alimentos,4.2,0,75
+2026-03-14,Detergente,Limpieza,5.0,0,31
+2026-03-14,Jabon,Limpieza,1.2,0,52
+2026-03-14,Sarten,Hogar,22.0,0,4
+2026-03-14,Olla grande,Hogar,35.0,0,1
+2026-03-14,Licuadora,Electro,60.0,0,2
+2026-03-15,Aceite de oliva,Alimentos,7.22,1,118
+2026-03-15,Arroz 5kg,Alimentos,6.0,0,119
+2026-03-15,Cafe molido,Alimentos,4.2,0,62
+2026-03-15,Detergente,Limpieza,5.0,0,39
+2026-03-15,Jabon,Limpieza,1.2,0,47
+2026-03-15,Sarten,Hogar,22.0,0,6
+2026-03-15,Olla grande,Hogar,35.0,0,1
+2026-03-15,Licuadora,Electro,51.0,1,3
+2026-03-16,Aceite de oliva,Alimentos,8.5,0,57
+2026-03-16,Arroz 5kg,Alimentos,6.0,0,79
+2026-03-16,Cafe molido,Alimentos,4.2,0,52
+2026-03-16,Detergente,Limpieza,5.0,0,36
+2026-03-16,Jabon,Limpieza,1.02,1,64
+2026-03-16,Sarten,Hogar,22.0,0,3
+2026-03-16,Olla grande,Hogar,29.75,1,2
+2026-03-16,Licuadora,Electro,60.0,0,2
+2026-03-17,Aceite de oliva,Alimentos,8.5,0,57
+2026-03-17,Arroz 5kg,Alimentos,5.1,1,114
+2026-03-17,Cafe molido,Alimentos,4.2,0,48
+2026-03-17,Detergente,Limpieza,5.0,0,25
+2026-03-17,Jabon,Limpieza,1.2,0,45
+2026-03-17,Sarten,Hogar,22.0,0,1
+2026-03-17,Olla grande,Hogar,35.0,0,2
+2026-03-17,Licuadora,Electro,60.0,0,0
+2026-03-18,Aceite de oliva,Alimentos,8.5,0,55
+2026-03-18,Arroz 5kg,Alimentos,6.0,0,84
+2026-03-18,Cafe molido,Alimentos,4.2,0,64
+2026-03-18,Detergente,Limpieza,5.0,0,35
+2026-03-18,Jabon,Limpieza,1.2,0,41
+2026-03-18,Sarten,Hogar,22.0,0,4
+2026-03-18,Olla grande,Hogar,35.0,0,1
+2026-03-18,Licuadora,Electro,60.0,0,2
+2026-03-19,Aceite de oliva,Alimentos,7.22,1,84
+2026-03-19,Arroz 5kg,Alimentos,6.0,0,81
+2026-03-19,Cafe molido,Alimentos,4.2,0,62
+2026-03-19,Detergente,Limpieza,5.0,0,27
+2026-03-19,Jabon,Limpieza,1.2,0,39
+2026-03-19,Sarten,Hogar,22.0,0,3
+2026-03-19,Olla grande,Hogar,35.0,0,2
+2026-03-19,Licuadora,Electro,60.0,0,0
+2026-03-20,Aceite de oliva,Alimentos,8.5,0,70
+2026-03-20,Arroz 5kg,Alimentos,6.0,0,69
+2026-03-20,Cafe molido,Alimentos,4.2,0,54
+2026-03-20,Detergente,Limpieza,5.0,0,34
+2026-03-20,Jabon,Limpieza,1.2,0,38
+2026-03-20,Sarten,Hogar,22.0,0,4
+2026-03-20,Olla grande,Hogar,35.0,0,2
+2026-03-20,Licuadora,Electro,60.0,0,1
+2026-03-21,Aceite de oliva,Alimentos,8.5,0,89
+2026-03-21,Arroz 5kg,Alimentos,6.0,0,116
+2026-03-21,Cafe molido,Alimentos,4.2,0,69
+2026-03-21,Detergente,Limpieza,5.0,0,50
+2026-03-21,Jabon,Limpieza,1.2,0,47
+2026-03-21,Sarten,Hogar,22.0,0,4
+2026-03-21,Olla grande,Hogar,35.0,0,0
+2026-03-21,Licuadora,Electro,60.0,0,3
+2026-03-22,Aceite de oliva,Alimentos,8.5,0,77
+2026-03-22,Arroz 5kg,Alimentos,6.0,0,101
+2026-03-22,Cafe molido,Alimentos,4.2,0,61
+2026-03-22,Detergente,Limpieza,5.0,0,28
+2026-03-22,Jabon,Limpieza,1.2,0,51
+2026-03-22,Sarten,Hogar,22.0,0,6
+2026-03-22,Olla grande,Hogar,35.0,0,0
+2026-03-22,Licuadora,Electro,60.0,0,2
+2026-03-23,Aceite de oliva,Alimentos,8.5,0,54
+2026-03-23,Arroz 5kg,Alimentos,6.0,0,78
+2026-03-23,Cafe molido,Alimentos,4.2,0,42
+2026-03-23,Detergente,Limpieza,5.0,0,26
+2026-03-23,Jabon,Limpieza,1.2,0,31
+2026-03-23,Sarten,Hogar,22.0,0,2
+2026-03-23,Olla grande,Hogar,35.0,0,2
+2026-03-23,Licuadora,Electro,60.0,0,4
+2026-03-24,Aceite de oliva,Alimentos,8.5,0,69
+2026-03-24,Arroz 5kg,Alimentos,6.0,0,85
+2026-03-24,Cafe molido,Alimentos,4.2,0,40
+2026-03-24,Detergente,Limpieza,5.0,0,31
+2026-03-24,Jabon,Limpieza,1.2,0,40
+2026-03-24,Sarten,Hogar,22.0,0,3
+2026-03-24,Olla grande,Hogar,35.0,0,0
+2026-03-24,Licuadora,Electro,51.0,1,1
+2026-03-25,Aceite de oliva,Alimentos,8.5,0,74
+2026-03-25,Arroz 5kg,Alimentos,6.0,0,92
+2026-03-25,Cafe molido,Alimentos,3.57,1,61
+2026-03-25,Detergente,Limpieza,5.0,0,40
+2026-03-25,Jabon,Limpieza,1.2,0,49
+2026-03-25,Sarten,Hogar,22.0,0,2
+2026-03-25,Olla grande,Hogar,35.0,0,1
+2026-03-25,Licuadora,Electro,60.0,0,1
+2026-03-26,Aceite de oliva,Alimentos,8.5,0,72
+2026-03-26,Arroz 5kg,Alimentos,6.0,0,85
+2026-03-26,Cafe molido,Alimentos,4.2,0,49
+2026-03-26,Detergente,Limpieza,5.0,0,28
+2026-03-26,Jabon,Limpieza,1.2,0,37
+2026-03-26,Sarten,Hogar,22.0,0,3
+2026-03-26,Olla grande,Hogar,35.0,0,0
+2026-03-26,Licuadora,Electro,60.0,0,0
+2026-03-27,Aceite de oliva,Alimentos,8.5,0,71
+2026-03-27,Arroz 5kg,Alimentos,6.0,0,90
+2026-03-27,Cafe molido,Alimentos,4.2,0,45
+2026-03-27,Detergente,Limpieza,5.0,0,34
+2026-03-27,Jabon,Limpieza,1.2,0,32
+2026-03-27,Sarten,Hogar,18.7,1,3
+2026-03-27,Olla grande,Hogar,35.0,0,3
+2026-03-27,Licuadora,Electro,60.0,0,1
+2026-03-28,Aceite de oliva,Alimentos,8.5,0,77
+2026-03-28,Arroz 5kg,Alimentos,6.0,0,85
+2026-03-28,Cafe molido,Alimentos,4.2,0,59
+2026-03-28,Detergente,Limpieza,5.0,0,33
+2026-03-28,Jabon,Limpieza,1.2,0,47
+2026-03-28,Sarten,Hogar,22.0,0,5
+2026-03-28,Olla grande,Hogar,35.0,0,1
+2026-03-28,Licuadora,Electro,60.0,0,1
+2026-03-29,Aceite de oliva,Alimentos,8.5,0,77
+2026-03-29,Arroz 5kg,Alimentos,6.0,0,116
+2026-03-29,Cafe molido,Alimentos,4.2,0,55
+2026-03-29,Detergente,Limpieza,5.0,0,36
+2026-03-29,Jabon,Limpieza,1.02,1,76
+2026-03-29,Sarten,Hogar,22.0,0,4
+2026-03-29,Olla grande,Hogar,29.75,1,4
+2026-03-29,Licuadora,Electro,60.0,0,3
+2026-03-30,Aceite de oliva,Alimentos,8.5,0,53
+2026-03-30,Arroz 5kg,Alimentos,6.0,0,84
+2026-03-30,Cafe molido,Alimentos,4.2,0,41
+2026-03-30,Detergente,Limpieza,5.0,0,21
+2026-03-30,Jabon,Limpieza,1.2,0,48
+2026-03-30,Sarten,Hogar,22.0,0,5
+2026-03-30,Olla grande,Hogar,35.0,0,1
+2026-03-30,Licuadora,Electro,60.0,0,2
+2026-03-31,Aceite de oliva,Alimentos,8.5,0,71
+2026-03-31,Arroz 5kg,Alimentos,6.0,0,82
+2026-03-31,Cafe molido,Alimentos,4.2,0,48
+2026-03-31,Detergente,Limpieza,5.0,0,31
+2026-03-31,Jabon,Limpieza,1.2,0,33
+2026-03-31,Sarten,Hogar,22.0,0,2
+2026-03-31,Olla grande,Hogar,29.75,1,3
+2026-03-31,Licuadora,Electro,60.0,0,2
+2026-04-01,Aceite de oliva,Alimentos,8.5,0,71
+2026-04-01,Arroz 5kg,Alimentos,6.0,0,86
+2026-04-01,Cafe molido,Alimentos,4.2,0,48
+2026-04-01,Detergente,Limpieza,5.0,0,29
+2026-04-01,Jabon,Limpieza,1.2,0,38
+2026-04-01,Sarten,Hogar,22.0,0,3
+2026-04-01,Olla grande,Hogar,35.0,0,2
+2026-04-01,Licuadora,Electro,60.0,0,4
+2026-04-02,Aceite de oliva,Alimentos,8.5,0,47
+2026-04-02,Arroz 5kg,Alimentos,5.1,1,120
+2026-04-02,Cafe molido,Alimentos,4.2,0,28
+2026-04-02,Detergente,Limpieza,5.0,0,29
+2026-04-02,Jabon,Limpieza,1.2,0,34
+2026-04-02,Sarten,Hogar,22.0,0,4
+2026-04-02,Olla grande,Hogar,35.0,0,1
+2026-04-02,Licuadora,Electro,60.0,0,1
+2026-04-03,Aceite de oliva,Alimentos,8.5,0,61
+2026-04-03,Arroz 5kg,Alimentos,6.0,0,99
+2026-04-03,Cafe molido,Alimentos,4.2,0,52
+2026-04-03,Detergente,Limpieza,5.0,0,28
+2026-04-03,Jabon,Limpieza,1.2,0,39
+2026-04-03,Sarten,Hogar,22.0,0,4
+2026-04-03,Olla grande,Hogar,35.0,0,2
+2026-04-03,Licuadora,Electro,60.0,0,3
+2026-04-04,Aceite de oliva,Alimentos,8.5,0,66
+2026-04-04,Arroz 5kg,Alimentos,6.0,0,106
+2026-04-04,Cafe molido,Alimentos,3.57,1,83
+2026-04-04,Detergente,Limpieza,5.0,0,49
+2026-04-04,Jabon,Limpieza,1.02,1,72
+2026-04-04,Sarten,Hogar,22.0,0,6
+2026-04-04,Olla grande,Hogar,35.0,0,1
+2026-04-04,Licuadora,Electro,60.0,0,1
+2026-04-05,Aceite de oliva,Alimentos,8.5,0,80
+2026-04-05,Arroz 5kg,Alimentos,6.0,0,136
+2026-04-05,Cafe molido,Alimentos,4.2,0,59
+2026-04-05,Detergente,Limpieza,5.0,0,44
+2026-04-05,Jabon,Limpieza,1.2,0,55
+2026-04-05,Sarten,Hogar,22.0,0,1
+2026-04-05,Olla grande,Hogar,35.0,0,4
+2026-04-05,Licuadora,Electro,60.0,0,2
+2026-04-06,Aceite de oliva,Alimentos,8.5,0,61
+2026-04-06,Arroz 5kg,Alimentos,6.0,0,98
+2026-04-06,Cafe molido,Alimentos,4.2,0,48
+2026-04-06,Detergente,Limpieza,5.0,0,29
+2026-04-06,Jabon,Limpieza,1.2,0,46
+2026-04-06,Sarten,Hogar,18.7,1,6
+2026-04-06,Olla grande,Hogar,35.0,0,0
+2026-04-06,Licuadora,Electro,60.0,0,0
+2026-04-07,Aceite de oliva,Alimentos,7.22,1,71
+2026-04-07,Arroz 5kg,Alimentos,6.0,0,89
+2026-04-07,Cafe molido,Alimentos,4.2,0,51
+2026-04-07,Detergente,Limpieza,5.0,0,27
+2026-04-07,Jabon,Limpieza,1.2,0,34
+2026-04-07,Sarten,Hogar,22.0,0,3
+2026-04-07,Olla grande,Hogar,35.0,0,1
+2026-04-07,Licuadora,Electro,60.0,0,0
+2026-04-08,Aceite de oliva,Alimentos,8.5,0,59
+2026-04-08,Arroz 5kg,Alimentos,6.0,0,95
+2026-04-08,Cafe molido,Alimentos,3.57,1,90
+2026-04-08,Detergente,Limpieza,5.0,0,24
+2026-04-08,Jabon,Limpieza,1.2,0,38
+2026-04-08,Sarten,Hogar,22.0,0,4
+2026-04-08,Olla grande,Hogar,29.75,1,2
+2026-04-08,Licuadora,Electro,60.0,0,1
+2026-04-09,Aceite de oliva,Alimentos,8.5,0,63
+2026-04-09,Arroz 5kg,Alimentos,6.0,0,77
+2026-04-09,Cafe molido,Alimentos,4.2,0,39
+2026-04-09,Detergente,Limpieza,5.0,0,26
+2026-04-09,Jabon,Limpieza,1.2,0,39
+2026-04-09,Sarten,Hogar,22.0,0,2
+2026-04-09,Olla grande,Hogar,35.0,0,0
+2026-04-09,Licuadora,Electro,51.0,1,3
+2026-04-10,Aceite de oliva,Alimentos,8.5,0,61
+2026-04-10,Arroz 5kg,Alimentos,6.0,0,98
+2026-04-10,Cafe molido,Alimentos,4.2,0,56
+2026-04-10,Detergente,Limpieza,5.0,0,25
+2026-04-10,Jabon,Limpieza,1.2,0,38
+2026-04-10,Sarten,Hogar,22.0,0,5
+2026-04-10,Olla grande,Hogar,35.0,0,3
+2026-04-10,Licuadora,Electro,60.0,0,2
+2026-04-11,Aceite de oliva,Alimentos,8.5,0,79
+2026-04-11,Arroz 5kg,Alimentos,6.0,0,103
+2026-04-11,Cafe molido,Alimentos,4.2,0,64
+2026-04-11,Detergente,Limpieza,5.0,0,42
+2026-04-11,Jabon,Limpieza,1.2,0,56
+2026-04-11,Sarten,Hogar,22.0,0,3
+2026-04-11,Olla grande,Hogar,35.0,0,4
+2026-04-11,Licuadora,Electro,60.0,0,0
+2026-04-12,Aceite de oliva,Alimentos,8.5,0,76
+2026-04-12,Arroz 5kg,Alimentos,5.1,1,159
+2026-04-12,Cafe molido,Alimentos,3.57,1,101
+2026-04-12,Detergente,Limpieza,5.0,0,32
+2026-04-12,Jabon,Limpieza,1.2,0,52
+2026-04-12,Sarten,Hogar,22.0,0,5
+2026-04-12,Olla grande,Hogar,35.0,0,4
+2026-04-12,Licuadora,Electro,60.0,0,0
+2026-04-13,Aceite de oliva,Alimentos,8.5,0,64
+2026-04-13,Arroz 5kg,Alimentos,6.0,0,86
+2026-04-13,Cafe molido,Alimentos,4.2,0,51
+2026-04-13,Detergente,Limpieza,5.0,0,31
+2026-04-13,Jabon,Limpieza,1.2,0,33
+2026-04-13,Sarten,Hogar,22.0,0,2
+2026-04-13,Olla grande,Hogar,35.0,0,0
+2026-04-13,Licuadora,Electro,60.0,0,1
+2026-04-14,Aceite de oliva,Alimentos,8.5,0,44
+2026-04-14,Arroz 5kg,Alimentos,5.1,1,128
+2026-04-14,Cafe molido,Alimentos,4.2,0,43
+2026-04-14,Detergente,Limpieza,5.0,0,25
+2026-04-14,Jabon,Limpieza,1.2,0,36
+2026-04-14,Sarten,Hogar,22.0,0,3
+2026-04-14,Olla grande,Hogar,35.0,0,0
+2026-04-14,Licuadora,Electro,51.0,1,0
+2026-04-15,Aceite de oliva,Alimentos,8.5,0,73
+2026-04-15,Arroz 5kg,Alimentos,6.0,0,91
+2026-04-15,Cafe molido,Alimentos,4.2,0,58
+2026-04-15,Detergente,Limpieza,5.0,0,34
+2026-04-15,Jabon,Limpieza,1.2,0,29
+2026-04-15,Sarten,Hogar,18.7,1,1
+2026-04-15,Olla grande,Hogar,35.0,0,2
+2026-04-15,Licuadora,Electro,60.0,0,2
+2026-04-16,Aceite de oliva,Alimentos,7.22,1,90
+2026-04-16,Arroz 5kg,Alimentos,6.0,0,106
+2026-04-16,Cafe molido,Alimentos,4.2,0,53
+2026-04-16,Detergente,Limpieza,5.0,0,25
+2026-04-16,Jabon,Limpieza,1.2,0,39
+2026-04-16,Sarten,Hogar,22.0,0,5
+2026-04-16,Olla grande,Hogar,29.75,1,2
+2026-04-16,Licuadora,Electro,60.0,0,1
+2026-04-17,Aceite de oliva,Alimentos,8.5,0,61
+2026-04-17,Arroz 5kg,Alimentos,5.1,1,123
+2026-04-17,Cafe molido,Alimentos,4.2,0,38
+2026-04-17,Detergente,Limpieza,5.0,0,24
+2026-04-17,Jabon,Limpieza,1.2,0,35
+2026-04-17,Sarten,Hogar,22.0,0,3
+2026-04-17,Olla grande,Hogar,35.0,0,3
+2026-04-17,Licuadora,Electro,60.0,0,1
+2026-04-18,Aceite de oliva,Alimentos,8.5,0,107
+2026-04-18,Arroz 5kg,Alimentos,6.0,0,120
+2026-04-18,Cafe molido,Alimentos,4.2,0,58
+2026-04-18,Detergente,Limpieza,5.0,0,29
+2026-04-18,Jabon,Limpieza,1.2,0,50
+2026-04-18,Sarten,Hogar,22.0,0,4
+2026-04-18,Olla grande,Hogar,35.0,0,3
+2026-04-18,Licuadora,Electro,60.0,0,1
+2026-04-19,Aceite de oliva,Alimentos,8.5,0,83
+2026-04-19,Arroz 5kg,Alimentos,6.0,0,116
+2026-04-19,Cafe molido,Alimentos,4.2,0,48
+2026-04-19,Detergente,Limpieza,5.0,0,30
+2026-04-19,Jabon,Limpieza,1.2,0,57
+2026-04-19,Sarten,Hogar,22.0,0,7
+2026-04-19,Olla grande,Hogar,35.0,0,1
+2026-04-19,Licuadora,Electro,60.0,0,1
+2026-04-20,Aceite de oliva,Alimentos,8.5,0,71
+2026-04-20,Arroz 5kg,Alimentos,6.0,0,91
+2026-04-20,Cafe molido,Alimentos,4.2,0,46
+2026-04-20,Detergente,Limpieza,5.0,0,35
+2026-04-20,Jabon,Limpieza,1.2,0,35
+2026-04-20,Sarten,Hogar,22.0,0,2
+2026-04-20,Olla grande,Hogar,35.0,0,1
+2026-04-20,Licuadora,Electro,60.0,0,1
+2026-04-21,Aceite de oliva,Alimentos,8.5,0,60
+2026-04-21,Arroz 5kg,Alimentos,6.0,0,90
+2026-04-21,Cafe molido,Alimentos,4.2,0,49
+2026-04-21,Detergente,Limpieza,5.0,0,21
+2026-04-21,Jabon,Limpieza,1.2,0,42
+2026-04-21,Sarten,Hogar,22.0,0,1
+2026-04-21,Olla grande,Hogar,35.0,0,2
+2026-04-21,Licuadora,Electro,60.0,0,2
+2026-04-22,Aceite de oliva,Alimentos,8.5,0,55
+2026-04-22,Arroz 5kg,Alimentos,5.1,1,116
+2026-04-22,Cafe molido,Alimentos,4.2,0,40
+2026-04-22,Detergente,Limpieza,4.25,1,31
+2026-04-22,Jabon,Limpieza,1.2,0,48
+2026-04-22,Sarten,Hogar,18.7,1,4
+2026-04-22,Olla grande,Hogar,35.0,0,0
+2026-04-22,Licuadora,Electro,60.0,0,2
+2026-04-23,Aceite de oliva,Alimentos,8.5,0,68
+2026-04-23,Arroz 5kg,Alimentos,6.0,0,100
+2026-04-23,Cafe molido,Alimentos,4.2,0,43
+2026-04-23,Detergente,Limpieza,5.0,0,28
+2026-04-23,Jabon,Limpieza,1.2,0,40
+2026-04-23,Sarten,Hogar,22.0,0,3
+2026-04-23,Olla grande,Hogar,35.0,0,2
+2026-04-23,Licuadora,Electro,60.0,0,0
+2026-04-24,Aceite de oliva,Alimentos,8.5,0,57
+2026-04-24,Arroz 5kg,Alimentos,6.0,0,85
+2026-04-24,Cafe molido,Alimentos,4.2,0,48
+2026-04-24,Detergente,Limpieza,5.0,0,36
+2026-04-24,Jabon,Limpieza,1.02,1,61
+2026-04-24,Sarten,Hogar,22.0,0,2
+2026-04-24,Olla grande,Hogar,35.0,0,2
+2026-04-24,Licuadora,Electro,60.0,0,0
+2026-04-25,Aceite de oliva,Alimentos,8.5,0,102
+2026-04-25,Arroz 5kg,Alimentos,6.0,0,105
+2026-04-25,Cafe molido,Alimentos,4.2,0,72
+2026-04-25,Detergente,Limpieza,5.0,0,42
+2026-04-25,Jabon,Limpieza,1.2,0,46
+2026-04-25,Sarten,Hogar,22.0,0,4
+2026-04-25,Olla grande,Hogar,35.0,0,2
+2026-04-25,Licuadora,Electro,60.0,0,2
+2026-04-26,Aceite de oliva,Alimentos,8.5,0,85
+2026-04-26,Arroz 5kg,Alimentos,6.0,0,124
+2026-04-26,Cafe molido,Alimentos,4.2,0,77
+2026-04-26,Detergente,Limpieza,5.0,0,32
+2026-04-26,Jabon,Limpieza,1.2,0,48
+2026-04-26,Sarten,Hogar,18.7,1,2
+2026-04-26,Olla grande,Hogar,35.0,0,1
+2026-04-26,Licuadora,Electro,60.0,0,2
+2026-04-27,Aceite de oliva,Alimentos,7.22,1,95
+2026-04-27,Arroz 5kg,Alimentos,6.0,0,78
+2026-04-27,Cafe molido,Alimentos,4.2,0,45
+2026-04-27,Detergente,Limpieza,4.25,1,49
+2026-04-27,Jabon,Limpieza,1.02,1,56
+2026-04-27,Sarten,Hogar,22.0,0,1
+2026-04-27,Olla grande,Hogar,35.0,0,0
+2026-04-27,Licuadora,Electro,60.0,0,3
+2026-04-28,Aceite de oliva,Alimentos,8.5,0,67
+2026-04-28,Arroz 5kg,Alimentos,6.0,0,73
+2026-04-28,Cafe molido,Alimentos,4.2,0,52
+2026-04-28,Detergente,Limpieza,5.0,0,32
+2026-04-28,Jabon,Limpieza,1.2,0,42
+2026-04-28,Sarten,Hogar,22.0,0,7
+2026-04-28,Olla grande,Hogar,35.0,0,4
+2026-04-28,Licuadora,Electro,60.0,0,0
+2026-04-29,Aceite de oliva,Alimentos,8.5,0,67
+2026-04-29,Arroz 5kg,Alimentos,6.0,0,73
+2026-04-29,Cafe molido,Alimentos,4.2,0,62
+2026-04-29,Detergente,Limpieza,5.0,0,27
+2026-04-29,Jabon,Limpieza,1.2,0,36
+2026-04-29,Sarten,Hogar,22.0,0,4
+2026-04-29,Olla grande,Hogar,35.0,0,2
+2026-04-29,Licuadora,Electro,60.0,0,1
+2026-04-30,Aceite de oliva,Alimentos,8.5,0,55
+2026-04-30,Arroz 5kg,Alimentos,6.0,0,94
+2026-04-30,Cafe molido,Alimentos,4.2,0,40
+2026-04-30,Detergente,Limpieza,5.0,0,36
+2026-04-30,Jabon,Limpieza,1.2,0,35
+2026-04-30,Sarten,Hogar,18.7,1,4
+2026-04-30,Olla grande,Hogar,35.0,0,2
+2026-04-30,Licuadora,Electro,51.0,1,3
+2026-05-01,Aceite de oliva,Alimentos,8.5,0,69
+2026-05-01,Arroz 5kg,Alimentos,6.0,0,99
+2026-05-01,Cafe molido,Alimentos,4.2,0,44
+2026-05-01,Detergente,Limpieza,4.25,1,44
+2026-05-01,Jabon,Limpieza,1.2,0,38
+2026-05-01,Sarten,Hogar,22.0,0,1
+2026-05-01,Olla grande,Hogar,35.0,0,3
+2026-05-01,Licuadora,Electro,60.0,0,1
+2026-05-02,Aceite de oliva,Alimentos,8.5,0,89
+2026-05-02,Arroz 5kg,Alimentos,6.0,0,100
+2026-05-02,Cafe molido,Alimentos,4.2,0,73
+2026-05-02,Detergente,Limpieza,5.0,0,37
+2026-05-02,Jabon,Limpieza,1.2,0,44
+2026-05-02,Sarten,Hogar,22.0,0,6
+2026-05-02,Olla grande,Hogar,35.0,0,1
+2026-05-02,Licuadora,Electro,60.0,0,1
+2026-05-03,Aceite de oliva,Alimentos,8.5,0,81
+2026-05-03,Arroz 5kg,Alimentos,6.0,0,115
+2026-05-03,Cafe molido,Alimentos,4.2,0,57
+2026-05-03,Detergente,Limpieza,5.0,0,41
+2026-05-03,Jabon,Limpieza,1.2,0,49
+2026-05-03,Sarten,Hogar,22.0,0,8
+2026-05-03,Olla grande,Hogar,35.0,0,2
+2026-05-03,Licuadora,Electro,60.0,0,3
+2026-05-04,Aceite de oliva,Alimentos,7.22,1,108
+2026-05-04,Arroz 5kg,Alimentos,6.0,0,87
+2026-05-04,Cafe molido,Alimentos,4.2,0,51
+2026-05-04,Detergente,Limpieza,5.0,0,26
+2026-05-04,Jabon,Limpieza,1.2,0,40
+2026-05-04,Sarten,Hogar,22.0,0,4
+2026-05-04,Olla grande,Hogar,35.0,0,3
+2026-05-04,Licuadora,Electro,60.0,0,2
+2026-05-05,Aceite de oliva,Alimentos,8.5,0,76
+2026-05-05,Arroz 5kg,Alimentos,6.0,0,94
+2026-05-05,Cafe molido,Alimentos,3.57,1,75
+2026-05-05,Detergente,Limpieza,4.25,1,54
+2026-05-05,Jabon,Limpieza,1.2,0,42
+2026-05-05,Sarten,Hogar,22.0,0,3
+2026-05-05,Olla grande,Hogar,35.0,0,3
+2026-05-05,Licuadora,Electro,60.0,0,1
+2026-05-06,Aceite de oliva,Alimentos,8.5,0,59
+2026-05-06,Arroz 5kg,Alimentos,6.0,0,78
+2026-05-06,Cafe molido,Alimentos,4.2,0,59
+2026-05-06,Detergente,Limpieza,5.0,0,34
+2026-05-06,Jabon,Limpieza,1.2,0,38
+2026-05-06,Sarten,Hogar,22.0,0,3
+2026-05-06,Olla grande,Hogar,35.0,0,1
+2026-05-06,Licuadora,Electro,60.0,0,1
+2026-05-07,Aceite de oliva,Alimentos,8.5,0,63
+2026-05-07,Arroz 5kg,Alimentos,6.0,0,93
+2026-05-07,Cafe molido,Alimentos,3.57,1,70
+2026-05-07,Detergente,Limpieza,5.0,0,34
+2026-05-07,Jabon,Limpieza,1.2,0,36
+2026-05-07,Sarten,Hogar,22.0,0,4
+2026-05-07,Olla grande,Hogar,35.0,0,4
+2026-05-07,Licuadora,Electro,60.0,0,1
+2026-05-08,Aceite de oliva,Alimentos,8.5,0,68
+2026-05-08,Arroz 5kg,Alimentos,6.0,0,99
+2026-05-08,Cafe molido,Alimentos,4.2,0,56
+2026-05-08,Detergente,Limpieza,5.0,0,34
+2026-05-08,Jabon,Limpieza,1.2,0,52
+2026-05-08,Sarten,Hogar,18.7,1,5
+2026-05-08,Olla grande,Hogar,35.0,0,1
+2026-05-08,Licuadora,Electro,60.0,0,0
+2026-05-09,Aceite de oliva,Alimentos,8.5,0,90
+2026-05-09,Arroz 5kg,Alimentos,6.0,0,117
+2026-05-09,Cafe molido,Alimentos,4.2,0,66
+2026-05-09,Detergente,Limpieza,5.0,0,41
+2026-05-09,Jabon,Limpieza,1.2,0,51
+2026-05-09,Sarten,Hogar,22.0,0,4
+2026-05-09,Olla grande,Hogar,35.0,0,2
+2026-05-09,Licuadora,Electro,51.0,1,1
+2026-05-10,Aceite de oliva,Alimentos,8.5,0,83
+2026-05-10,Arroz 5kg,Alimentos,6.0,0,119
+2026-05-10,Cafe molido,Alimentos,4.2,0,70
+2026-05-10,Detergente,Limpieza,5.0,0,38
+2026-05-10,Jabon,Limpieza,1.2,0,61
+2026-05-10,Sarten,Hogar,22.0,0,5
+2026-05-10,Olla grande,Hogar,35.0,0,1
+2026-05-10,Licuadora,Electro,60.0,0,0
+2026-05-11,Aceite de oliva,Alimentos,8.5,0,58
+2026-05-11,Arroz 5kg,Alimentos,6.0,0,85
+2026-05-11,Cafe molido,Alimentos,4.2,0,62
+2026-05-11,Detergente,Limpieza,5.0,0,37
+2026-05-11,Jabon,Limpieza,1.2,0,41
+2026-05-11,Sarten,Hogar,22.0,0,5
+2026-05-11,Olla grande,Hogar,35.0,0,3
+2026-05-11,Licuadora,Electro,60.0,0,2
+2026-05-12,Aceite de oliva,Alimentos,8.5,0,77
+2026-05-12,Arroz 5kg,Alimentos,6.0,0,96
+2026-05-12,Cafe molido,Alimentos,4.2,0,48
+2026-05-12,Detergente,Limpieza,5.0,0,32
+2026-05-12,Jabon,Limpieza,1.2,0,41
+2026-05-12,Sarten,Hogar,22.0,0,5
+2026-05-12,Olla grande,Hogar,35.0,0,3
+2026-05-12,Licuadora,Electro,60.0,0,2
+2026-05-13,Aceite de oliva,Alimentos,8.5,0,55
+2026-05-13,Arroz 5kg,Alimentos,6.0,0,95
+2026-05-13,Cafe molido,Alimentos,3.57,1,75
+2026-05-13,Detergente,Limpieza,5.0,0,37
+2026-05-13,Jabon,Limpieza,1.2,0,42
+2026-05-13,Sarten,Hogar,22.0,0,6
+2026-05-13,Olla grande,Hogar,35.0,0,2
+2026-05-13,Licuadora,Electro,60.0,0,1
+2026-05-14,Aceite de oliva,Alimentos,8.5,0,68
+2026-05-14,Arroz 5kg,Alimentos,5.1,1,121
+2026-05-14,Cafe molido,Alimentos,4.2,0,64
+2026-05-14,Detergente,Limpieza,5.0,0,33
+2026-05-14,Jabon,Limpieza,1.2,0,34
+2026-05-14,Sarten,Hogar,22.0,0,4
+2026-05-14,Olla grande,Hogar,29.75,1,0
+2026-05-14,Licuadora,Electro,51.0,1,2
+2026-05-15,Aceite de oliva,Alimentos,8.5,0,66
+2026-05-15,Arroz 5kg,Alimentos,5.1,1,122
+2026-05-15,Cafe molido,Alimentos,4.2,0,52
+2026-05-15,Detergente,Limpieza,5.0,0,41
+2026-05-15,Jabon,Limpieza,1.2,0,38
+2026-05-15,Sarten,Hogar,22.0,0,2
+2026-05-15,Olla grande,Hogar,35.0,0,4
+2026-05-15,Licuadora,Electro,60.0,0,5
+2026-05-16,Aceite de oliva,Alimentos,8.5,0,87
+2026-05-16,Arroz 5kg,Alimentos,6.0,0,103
+2026-05-16,Cafe molido,Alimentos,4.2,0,63
+2026-05-16,Detergente,Limpieza,5.0,0,28
+2026-05-16,Jabon,Limpieza,1.2,0,62
+2026-05-16,Sarten,Hogar,22.0,0,5
+2026-05-16,Olla grande,Hogar,35.0,0,3
+2026-05-16,Licuadora,Electro,60.0,0,2
+2026-05-17,Aceite de oliva,Alimentos,8.5,0,80
+2026-05-17,Arroz 5kg,Alimentos,6.0,0,125
+2026-05-17,Cafe molido,Alimentos,4.2,0,49
+2026-05-17,Detergente,Limpieza,5.0,0,40
+2026-05-17,Jabon,Limpieza,1.2,0,56
+2026-05-17,Sarten,Hogar,22.0,0,5
+2026-05-17,Olla grande,Hogar,35.0,0,1
+2026-05-17,Licuadora,Electro,51.0,1,1
+2026-05-18,Aceite de oliva,Alimentos,8.5,0,73
+2026-05-18,Arroz 5kg,Alimentos,6.0,0,91
+2026-05-18,Cafe molido,Alimentos,4.2,0,46
+2026-05-18,Detergente,Limpieza,5.0,0,30
+2026-05-18,Jabon,Limpieza,1.2,0,45
+2026-05-18,Sarten,Hogar,22.0,0,2
+2026-05-18,Olla grande,Hogar,35.0,0,2
+2026-05-18,Licuadora,Electro,60.0,0,5
+2026-05-19,Aceite de oliva,Alimentos,8.5,0,53
+2026-05-19,Arroz 5kg,Alimentos,6.0,0,82
+2026-05-19,Cafe molido,Alimentos,4.2,0,48
+2026-05-19,Detergente,Limpieza,5.0,0,32
+2026-05-19,Jabon,Limpieza,1.02,1,59
+2026-05-19,Sarten,Hogar,22.0,0,1
+2026-05-19,Olla grande,Hogar,35.0,0,1
+2026-05-19,Licuadora,Electro,60.0,0,1
+2026-05-20,Aceite de oliva,Alimentos,8.5,0,54
+2026-05-20,Arroz 5kg,Alimentos,6.0,0,75
+2026-05-20,Cafe molido,Alimentos,4.2,0,58
+2026-05-20,Detergente,Limpieza,5.0,0,27
+2026-05-20,Jabon,Limpieza,1.2,0,45
+2026-05-20,Sarten,Hogar,22.0,0,5
+2026-05-20,Olla grande,Hogar,35.0,0,2
+2026-05-20,Licuadora,Electro,60.0,0,0
+2026-05-21,Aceite de oliva,Alimentos,8.5,0,69
+2026-05-21,Arroz 5kg,Alimentos,6.0,0,77
+2026-05-21,Cafe molido,Alimentos,4.2,0,52
+2026-05-21,Detergente,Limpieza,5.0,0,21
+2026-05-21,Jabon,Limpieza,1.2,0,37
+2026-05-21,Sarten,Hogar,22.0,0,4
+2026-05-21,Olla grande,Hogar,35.0,0,1
+2026-05-21,Licuadora,Electro,60.0,0,1
+2026-05-22,Aceite de oliva,Alimentos,8.5,0,68
+2026-05-22,Arroz 5kg,Alimentos,6.0,0,81
+2026-05-22,Cafe molido,Alimentos,4.2,0,39
+2026-05-22,Detergente,Limpieza,5.0,0,39
+2026-05-22,Jabon,Limpieza,1.02,1,47
+2026-05-22,Sarten,Hogar,22.0,0,3
+2026-05-22,Olla grande,Hogar,35.0,0,3
+2026-05-22,Licuadora,Electro,60.0,0,1
+2026-05-23,Aceite de oliva,Alimentos,8.5,0,78
+2026-05-23,Arroz 5kg,Alimentos,6.0,0,121
+2026-05-23,Cafe molido,Alimentos,4.2,0,57
+2026-05-23,Detergente,Limpieza,5.0,0,32
+2026-05-23,Jabon,Limpieza,1.2,0,52
+2026-05-23,Sarten,Hogar,22.0,0,7
+2026-05-23,Olla grande,Hogar,35.0,0,3
+2026-05-23,Licuadora,Electro,51.0,1,3
+2026-05-24,Aceite de oliva,Alimentos,8.5,0,75
+2026-05-24,Arroz 5kg,Alimentos,6.0,0,98
+2026-05-24,Cafe molido,Alimentos,4.2,0,75
+2026-05-24,Detergente,Limpieza,5.0,0,43
+2026-05-24,Jabon,Limpieza,1.2,0,54
+2026-05-24,Sarten,Hogar,18.7,1,3
+2026-05-24,Olla grande,Hogar,29.75,1,1
+2026-05-24,Licuadora,Electro,60.0,0,3
+2026-05-25,Aceite de oliva,Alimentos,8.5,0,54
+2026-05-25,Arroz 5kg,Alimentos,6.0,0,96
+2026-05-25,Cafe molido,Alimentos,4.2,0,51
+2026-05-25,Detergente,Limpieza,5.0,0,26
+2026-05-25,Jabon,Limpieza,1.2,0,40
+2026-05-25,Sarten,Hogar,22.0,0,1
+2026-05-25,Olla grande,Hogar,35.0,0,2
+2026-05-25,Licuadora,Electro,60.0,0,2
+2026-05-26,Aceite de oliva,Alimentos,8.5,0,67
+2026-05-26,Arroz 5kg,Alimentos,6.0,0,104
+2026-05-26,Cafe molido,Alimentos,4.2,0,41
+2026-05-26,Detergente,Limpieza,5.0,0,33
+2026-05-26,Jabon,Limpieza,1.2,0,41
+2026-05-26,Sarten,Hogar,22.0,0,5
+2026-05-26,Olla grande,Hogar,35.0,0,1
+2026-05-26,Licuadora,Electro,60.0,0,0
+2026-05-27,Aceite de oliva,Alimentos,8.5,0,69
+2026-05-27,Arroz 5kg,Alimentos,6.0,0,91
+2026-05-27,Cafe molido,Alimentos,4.2,0,41
+2026-05-27,Detergente,Limpieza,5.0,0,32
+2026-05-27,Jabon,Limpieza,1.2,0,46
+2026-05-27,Sarten,Hogar,22.0,0,6
+2026-05-27,Olla grande,Hogar,35.0,0,0
+2026-05-27,Licuadora,Electro,60.0,0,3
+2026-05-28,Aceite de oliva,Alimentos,8.5,0,52
+2026-05-28,Arroz 5kg,Alimentos,6.0,0,72
+2026-05-28,Cafe molido,Alimentos,4.2,0,44
+2026-05-28,Detergente,Limpieza,5.0,0,31
+2026-05-28,Jabon,Limpieza,1.2,0,40
+2026-05-28,Sarten,Hogar,22.0,0,2
+2026-05-28,Olla grande,Hogar,35.0,0,1
+2026-05-28,Licuadora,Electro,60.0,0,2
+2026-05-29,Aceite de oliva,Alimentos,8.5,0,69
+2026-05-29,Arroz 5kg,Alimentos,6.0,0,100
+2026-05-29,Cafe molido,Alimentos,4.2,0,53
+2026-05-29,Detergente,Limpieza,5.0,0,24
+2026-05-29,Jabon,Limpieza,1.2,0,29
+2026-05-29,Sarten,Hogar,22.0,0,4
+2026-05-29,Olla grande,Hogar,35.0,0,3
+2026-05-29,Licuadora,Electro,60.0,0,0
+2026-05-30,Aceite de oliva,Alimentos,8.5,0,79
+2026-05-30,Arroz 5kg,Alimentos,6.0,0,103
+2026-05-30,Cafe molido,Alimentos,4.2,0,54
+2026-05-30,Detergente,Limpieza,4.25,1,53
+2026-05-30,Jabon,Limpieza,1.02,1,68
+2026-05-30,Sarten,Hogar,22.0,0,5
+2026-05-30,Olla grande,Hogar,35.0,0,2
+2026-05-30,Licuadora,Electro,60.0,0,3
+2026-05-31,Aceite de oliva,Alimentos,8.5,0,79
+2026-05-31,Arroz 5kg,Alimentos,6.0,0,115
+2026-05-31,Cafe molido,Alimentos,4.2,0,78
+2026-05-31,Detergente,Limpieza,5.0,0,37
+2026-05-31,Jabon,Limpieza,1.2,0,45
+2026-05-31,Sarten,Hogar,22.0,0,5
+2026-05-31,Olla grande,Hogar,35.0,0,2
+2026-05-31,Licuadora,Electro,60.0,0,2
+2026-06-01,Aceite de oliva,Alimentos,8.5,0,56
+2026-06-01,Arroz 5kg,Alimentos,6.0,0,94
+2026-06-01,Cafe molido,Alimentos,4.2,0,56
+2026-06-01,Detergente,Limpieza,5.0,0,31
+2026-06-01,Jabon,Limpieza,1.2,0,31
+2026-06-01,Sarten,Hogar,22.0,0,8
+2026-06-01,Olla grande,Hogar,35.0,0,0
+2026-06-01,Licuadora,Electro,60.0,0,1
+2026-06-02,Aceite de oliva,Alimentos,8.5,0,59
+2026-06-02,Arroz 5kg,Alimentos,6.0,0,95
+2026-06-02,Cafe molido,Alimentos,3.57,1,69
+2026-06-02,Detergente,Limpieza,5.0,0,25
+2026-06-02,Jabon,Limpieza,1.02,1,44
+2026-06-02,Sarten,Hogar,22.0,0,3
+2026-06-02,Olla grande,Hogar,35.0,0,2
+2026-06-02,Licuadora,Electro,60.0,0,1
+2026-06-03,Aceite de oliva,Alimentos,8.5,0,76
+2026-06-03,Arroz 5kg,Alimentos,6.0,0,100
+2026-06-03,Cafe molido,Alimentos,4.2,0,46
+2026-06-03,Detergente,Limpieza,5.0,0,29
+2026-06-03,Jabon,Limpieza,1.02,1,54
+2026-06-03,Sarten,Hogar,22.0,0,0
+2026-06-03,Olla grande,Hogar,35.0,0,1
+2026-06-03,Licuadora,Electro,60.0,0,0
+2026-06-04,Aceite de oliva,Alimentos,8.5,0,70
+2026-06-04,Arroz 5kg,Alimentos,6.0,0,99
+2026-06-04,Cafe molido,Alimentos,4.2,0,42
+2026-06-04,Detergente,Limpieza,5.0,0,24
+2026-06-04,Jabon,Limpieza,1.2,0,32
+2026-06-04,Sarten,Hogar,22.0,0,1
+2026-06-04,Olla grande,Hogar,35.0,0,1
+2026-06-04,Licuadora,Electro,60.0,0,3
+2026-06-05,Aceite de oliva,Alimentos,8.5,0,64
+2026-06-05,Arroz 5kg,Alimentos,6.0,0,72
+2026-06-05,Cafe molido,Alimentos,4.2,0,52
+2026-06-05,Detergente,Limpieza,5.0,0,35
+2026-06-05,Jabon,Limpieza,1.2,0,37
+2026-06-05,Sarten,Hogar,22.0,0,2
+2026-06-05,Olla grande,Hogar,35.0,0,0
+2026-06-05,Licuadora,Electro,60.0,0,2
+2026-06-06,Aceite de oliva,Alimentos,8.5,0,79
+2026-06-06,Arroz 5kg,Alimentos,6.0,0,98
+2026-06-06,Cafe molido,Alimentos,4.2,0,56
+2026-06-06,Detergente,Limpieza,5.0,0,36
+2026-06-06,Jabon,Limpieza,1.2,0,58
+2026-06-06,Sarten,Hogar,22.0,0,4
+2026-06-06,Olla grande,Hogar,35.0,0,3
+2026-06-06,Licuadora,Electro,60.0,0,1
+2026-06-07,Aceite de oliva,Alimentos,8.5,0,69
+2026-06-07,Arroz 5kg,Alimentos,5.1,1,161
+2026-06-07,Cafe molido,Alimentos,4.2,0,55
+2026-06-07,Detergente,Limpieza,5.0,0,40
+2026-06-07,Jabon,Limpieza,1.2,0,51
+2026-06-07,Sarten,Hogar,22.0,0,7
+2026-06-07,Olla grande,Hogar,35.0,0,2
+2026-06-07,Licuadora,Electro,60.0,0,1
+2026-06-08,Aceite de oliva,Alimentos,8.5,0,65
+2026-06-08,Arroz 5kg,Alimentos,6.0,0,84
+2026-06-08,Cafe molido,Alimentos,4.2,0,53
+2026-06-08,Detergente,Limpieza,5.0,0,35
+2026-06-08,Jabon,Limpieza,1.2,0,37
+2026-06-08,Sarten,Hogar,22.0,0,1
+2026-06-08,Olla grande,Hogar,35.0,0,5
+2026-06-08,Licuadora,Electro,60.0,0,2
+2026-06-09,Aceite de oliva,Alimentos,8.5,0,60
+2026-06-09,Arroz 5kg,Alimentos,6.0,0,90
+2026-06-09,Cafe molido,Alimentos,4.2,0,57
+2026-06-09,Detergente,Limpieza,5.0,0,25
+2026-06-09,Jabon,Limpieza,1.2,0,33
+2026-06-09,Sarten,Hogar,22.0,0,2
+2026-06-09,Olla grande,Hogar,35.0,0,4
+2026-06-09,Licuadora,Electro,60.0,0,0
+2026-06-10,Aceite de oliva,Alimentos,8.5,0,70
+2026-06-10,Arroz 5kg,Alimentos,6.0,0,94
+2026-06-10,Cafe molido,Alimentos,4.2,0,51
+2026-06-10,Detergente,Limpieza,5.0,0,28
+2026-06-10,Jabon,Limpieza,1.2,0,47
+2026-06-10,Sarten,Hogar,22.0,0,1
+2026-06-10,Olla grande,Hogar,35.0,0,2
+2026-06-10,Licuadora,Electro,60.0,0,2
+2026-06-11,Aceite de oliva,Alimentos,8.5,0,73
+2026-06-11,Arroz 5kg,Alimentos,6.0,0,90
+2026-06-11,Cafe molido,Alimentos,4.2,0,57
+2026-06-11,Detergente,Limpieza,5.0,0,23
+2026-06-11,Jabon,Limpieza,1.2,0,26
+2026-06-11,Sarten,Hogar,18.7,1,7
+2026-06-11,Olla grande,Hogar,29.75,1,2
+2026-06-11,Licuadora,Electro,60.0,0,2
+2026-06-12,Aceite de oliva,Alimentos,8.5,0,56
+2026-06-12,Arroz 5kg,Alimentos,6.0,0,92
+2026-06-12,Cafe molido,Alimentos,4.2,0,49
+2026-06-12,Detergente,Limpieza,5.0,0,30
+2026-06-12,Jabon,Limpieza,1.2,0,42
+2026-06-12,Sarten,Hogar,22.0,0,0
+2026-06-12,Olla grande,Hogar,35.0,0,2
+2026-06-12,Licuadora,Electro,60.0,0,1
+2026-06-13,Aceite de oliva,Alimentos,8.5,0,82
+2026-06-13,Arroz 5kg,Alimentos,6.0,0,116
+2026-06-13,Cafe molido,Alimentos,4.2,0,62
+2026-06-13,Detergente,Limpieza,5.0,0,31
+2026-06-13,Jabon,Limpieza,1.2,0,59
+2026-06-13,Sarten,Hogar,22.0,0,3
+2026-06-13,Olla grande,Hogar,35.0,0,4
+2026-06-13,Licuadora,Electro,60.0,0,1
+2026-06-14,Aceite de oliva,Alimentos,8.5,0,107
+2026-06-14,Arroz 5kg,Alimentos,6.0,0,126
+2026-06-14,Cafe molido,Alimentos,4.2,0,70
+2026-06-14,Detergente,Limpieza,5.0,0,40
+2026-06-14,Jabon,Limpieza,1.2,0,46
+2026-06-14,Sarten,Hogar,22.0,0,3
+2026-06-14,Olla grande,Hogar,35.0,0,3
+2026-06-14,Licuadora,Electro,60.0,0,0
+2026-06-15,Aceite de oliva,Alimentos,8.5,0,58
+2026-06-15,Arroz 5kg,Alimentos,6.0,0,80
+2026-06-15,Cafe molido,Alimentos,4.2,0,54
+2026-06-15,Detergente,Limpieza,5.0,0,28
+2026-06-15,Jabon,Limpieza,1.2,0,34
+2026-06-15,Sarten,Hogar,18.7,1,6
+2026-06-15,Olla grande,Hogar,35.0,0,1
+2026-06-15,Licuadora,Electro,60.0,0,2
+2026-06-16,Aceite de oliva,Alimentos,8.5,0,67
+2026-06-16,Arroz 5kg,Alimentos,6.0,0,95
+2026-06-16,Cafe molido,Alimentos,4.2,0,50
+2026-06-16,Detergente,Limpieza,5.0,0,28
+2026-06-16,Jabon,Limpieza,1.2,0,33
+2026-06-16,Sarten,Hogar,22.0,0,3
+2026-06-16,Olla grande,Hogar,35.0,0,0
+2026-06-16,Licuadora,Electro,60.0,0,2
+2026-06-17,Aceite de oliva,Alimentos,8.5,0,68
+2026-06-17,Arroz 5kg,Alimentos,6.0,0,82
+2026-06-17,Cafe molido,Alimentos,4.2,0,55
+2026-06-17,Detergente,Limpieza,5.0,0,21
+2026-06-17,Jabon,Limpieza,1.2,0,48
+2026-06-17,Sarten,Hogar,22.0,0,2
+2026-06-17,Olla grande,Hogar,35.0,0,0
+2026-06-17,Licuadora,Electro,60.0,0,2
+2026-06-18,Aceite de oliva,Alimentos,8.5,0,52
+2026-06-18,Arroz 5kg,Alimentos,6.0,0,83
+2026-06-18,Cafe molido,Alimentos,3.57,1,72
+2026-06-18,Detergente,Limpieza,5.0,0,23
+2026-06-18,Jabon,Limpieza,1.2,0,46
+2026-06-18,Sarten,Hogar,22.0,0,4
+2026-06-18,Olla grande,Hogar,29.75,1,3
+2026-06-18,Licuadora,Electro,60.0,0,0
+2026-06-19,Aceite de oliva,Alimentos,7.22,1,80
+2026-06-19,Arroz 5kg,Alimentos,6.0,0,80
+2026-06-19,Cafe molido,Alimentos,4.2,0,56
+2026-06-19,Detergente,Limpieza,5.0,0,30
+2026-06-19,Jabon,Limpieza,1.2,0,45
+2026-06-19,Sarten,Hogar,22.0,0,2
+2026-06-19,Olla grande,Hogar,29.75,1,3
+2026-06-19,Licuadora,Electro,60.0,0,1
+2026-06-20,Aceite de oliva,Alimentos,8.5,0,85
+2026-06-20,Arroz 5kg,Alimentos,6.0,0,120
+2026-06-20,Cafe molido,Alimentos,4.2,0,56
+2026-06-20,Detergente,Limpieza,5.0,0,32
+2026-06-20,Jabon,Limpieza,1.2,0,53
+2026-06-20,Sarten,Hogar,22.0,0,5
+2026-06-20,Olla grande,Hogar,35.0,0,2
+2026-06-20,Licuadora,Electro,60.0,0,0
+2026-06-21,Aceite de oliva,Alimentos,8.5,0,88
+2026-06-21,Arroz 5kg,Alimentos,6.0,0,114
+2026-06-21,Cafe molido,Alimentos,4.2,0,70
+2026-06-21,Detergente,Limpieza,5.0,0,34
+2026-06-21,Jabon,Limpieza,1.02,1,90
+2026-06-21,Sarten,Hogar,22.0,0,2
+2026-06-21,Olla grande,Hogar,35.0,0,2
+2026-06-21,Licuadora,Electro,60.0,0,1
+2026-06-22,Aceite de oliva,Alimentos,8.5,0,57
+2026-06-22,Arroz 5kg,Alimentos,6.0,0,75
+2026-06-22,Cafe molido,Alimentos,4.2,0,56
+2026-06-22,Detergente,Limpieza,5.0,0,38
+2026-06-22,Jabon,Limpieza,1.2,0,56
+2026-06-22,Sarten,Hogar,22.0,0,3
+2026-06-22,Olla grande,Hogar,35.0,0,1
+2026-06-22,Licuadora,Electro,60.0,0,0
+2026-06-23,Aceite de oliva,Alimentos,8.5,0,69
+2026-06-23,Arroz 5kg,Alimentos,6.0,0,80
+2026-06-23,Cafe molido,Alimentos,4.2,0,56
+2026-06-23,Detergente,Limpieza,4.25,1,43
+2026-06-23,Jabon,Limpieza,1.2,0,38
+2026-06-23,Sarten,Hogar,22.0,0,0
+2026-06-23,Olla grande,Hogar,35.0,0,4
+2026-06-23,Licuadora,Electro,60.0,0,1
+2026-06-24,Aceite de oliva,Alimentos,8.5,0,67
+2026-06-24,Arroz 5kg,Alimentos,6.0,0,94
+2026-06-24,Cafe molido,Alimentos,4.2,0,45
+2026-06-24,Detergente,Limpieza,5.0,0,38
+2026-06-24,Jabon,Limpieza,1.2,0,43
+2026-06-24,Sarten,Hogar,22.0,0,4
+2026-06-24,Olla grande,Hogar,35.0,0,3
+2026-06-24,Licuadora,Electro,60.0,0,0
+2026-06-25,Aceite de oliva,Alimentos,8.5,0,44
+2026-06-25,Arroz 5kg,Alimentos,6.0,0,80
+2026-06-25,Cafe molido,Alimentos,4.2,0,58
+2026-06-25,Detergente,Limpieza,5.0,0,26
+2026-06-25,Jabon,Limpieza,1.2,0,36
+2026-06-25,Sarten,Hogar,22.0,0,2
+2026-06-25,Olla grande,Hogar,35.0,0,0
+2026-06-25,Licuadora,Electro,60.0,0,3
+2026-06-26,Aceite de oliva,Alimentos,8.5,0,62
+2026-06-26,Arroz 5kg,Alimentos,6.0,0,94
+2026-06-26,Cafe molido,Alimentos,4.2,0,40
+2026-06-26,Detergente,Limpieza,5.0,0,23
+2026-06-26,Jabon,Limpieza,1.2,0,44
+2026-06-26,Sarten,Hogar,22.0,0,3
+2026-06-26,Olla grande,Hogar,35.0,0,1
+2026-06-26,Licuadora,Electro,60.0,0,1
+2026-06-27,Aceite de oliva,Alimentos,7.22,1,120
+2026-06-27,Arroz 5kg,Alimentos,6.0,0,119
+2026-06-27,Cafe molido,Alimentos,4.2,0,70
+2026-06-27,Detergente,Limpieza,5.0,0,43
+2026-06-27,Jabon,Limpieza,1.2,0,66
+2026-06-27,Sarten,Hogar,22.0,0,4
+2026-06-27,Olla grande,Hogar,35.0,0,4
+2026-06-27,Licuadora,Electro,60.0,0,3
+2026-06-28,Aceite de oliva,Alimentos,7.22,1,145
+2026-06-28,Arroz 5kg,Alimentos,6.0,0,118
+2026-06-28,Cafe molido,Alimentos,4.2,0,71
+2026-06-28,Detergente,Limpieza,5.0,0,35
+2026-06-28,Jabon,Limpieza,1.2,0,68
+2026-06-28,Sarten,Hogar,22.0,0,3
+2026-06-28,Olla grande,Hogar,35.0,0,1
+2026-06-28,Licuadora,Electro,60.0,0,1
+2026-06-29,Aceite de oliva,Alimentos,8.5,0,67
+2026-06-29,Arroz 5kg,Alimentos,6.0,0,76
+2026-06-29,Cafe molido,Alimentos,4.2,0,48
+2026-06-29,Detergente,Limpieza,4.25,1,44
+2026-06-29,Jabon,Limpieza,1.2,0,34
+2026-06-29,Sarten,Hogar,18.7,1,4
+2026-06-29,Olla grande,Hogar,35.0,0,0
+2026-06-29,Licuadora,Electro,60.0,0,1
+2026-06-30,Aceite de oliva,Alimentos,8.5,0,56
+2026-06-30,Arroz 5kg,Alimentos,6.0,0,102
+2026-06-30,Cafe molido,Alimentos,4.2,0,53
+2026-06-30,Detergente,Limpieza,5.0,0,28
+2026-06-30,Jabon,Limpieza,1.2,0,37
+2026-06-30,Sarten,Hogar,22.0,0,5
+2026-06-30,Olla grande,Hogar,35.0,0,1
+2026-06-30,Licuadora,Electro,60.0,0,1
+2026-07-01,Aceite de oliva,Alimentos,8.5,0,54
+2026-07-01,Arroz 5kg,Alimentos,6.0,0,91
+2026-07-01,Cafe molido,Alimentos,4.2,0,44
+2026-07-01,Detergente,Limpieza,5.0,0,24
+2026-07-01,Jabon,Limpieza,1.2,0,42
+2026-07-01,Sarten,Hogar,22.0,0,4
+2026-07-01,Olla grande,Hogar,35.0,0,1
+2026-07-01,Licuadora,Electro,60.0,0,1
+2026-07-02,Aceite de oliva,Alimentos,8.5,0,72
+2026-07-02,Arroz 5kg,Alimentos,6.0,0,95
+2026-07-02,Cafe molido,Alimentos,4.2,0,39
+2026-07-02,Detergente,Limpieza,5.0,0,25
+2026-07-02,Jabon,Limpieza,1.2,0,29
+2026-07-02,Sarten,Hogar,22.0,0,4
+2026-07-02,Olla grande,Hogar,35.0,0,0
+2026-07-02,Licuadora,Electro,60.0,0,3
+2026-07-03,Aceite de oliva,Alimentos,8.5,0,59
+2026-07-03,Arroz 5kg,Alimentos,6.0,0,86
+2026-07-03,Cafe molido,Alimentos,4.2,0,50
+2026-07-03,Detergente,Limpieza,4.25,1,47
+2026-07-03,Jabon,Limpieza,1.2,0,48
+2026-07-03,Sarten,Hogar,22.0,0,4
+2026-07-03,Olla grande,Hogar,35.0,0,3
+2026-07-03,Licuadora,Electro,60.0,0,4
+2026-07-04,Aceite de oliva,Alimentos,8.5,0,85
+2026-07-04,Arroz 5kg,Alimentos,6.0,0,118
+2026-07-04,Cafe molido,Alimentos,4.2,0,63
+2026-07-04,Detergente,Limpieza,5.0,0,35
+2026-07-04,Jabon,Limpieza,1.2,0,52
+2026-07-04,Sarten,Hogar,22.0,0,2
+2026-07-04,Olla grande,Hogar,35.0,0,1
+2026-07-04,Licuadora,Electro,60.0,0,2
+2026-07-05,Aceite de oliva,Alimentos,8.5,0,82
+2026-07-05,Arroz 5kg,Alimentos,6.0,0,100
+2026-07-05,Cafe molido,Alimentos,4.2,0,64
+2026-07-05,Detergente,Limpieza,4.25,1,54
+2026-07-05,Jabon,Limpieza,1.2,0,52
+2026-07-05,Sarten,Hogar,22.0,0,6
+2026-07-05,Olla grande,Hogar,35.0,0,1
+2026-07-05,Licuadora,Electro,60.0,0,0
+2026-07-06,Aceite de oliva,Alimentos,8.5,0,69
+2026-07-06,Arroz 5kg,Alimentos,6.0,0,97
+2026-07-06,Cafe molido,Alimentos,3.57,1,50
+2026-07-06,Detergente,Limpieza,5.0,0,31
+2026-07-06,Jabon,Limpieza,1.2,0,30
+2026-07-06,Sarten,Hogar,22.0,0,1
+2026-07-06,Olla grande,Hogar,35.0,0,2
+2026-07-06,Licuadora,Electro,60.0,0,2
+2026-07-07,Aceite de oliva,Alimentos,8.5,0,69
+2026-07-07,Arroz 5kg,Alimentos,6.0,0,83
+2026-07-07,Cafe molido,Alimentos,4.2,0,39
+2026-07-07,Detergente,Limpieza,5.0,0,32
+2026-07-07,Jabon,Limpieza,1.2,0,39
+2026-07-07,Sarten,Hogar,22.0,0,2
+2026-07-07,Olla grande,Hogar,35.0,0,2
+2026-07-07,Licuadora,Electro,60.0,0,4
+2026-07-08,Aceite de oliva,Alimentos,8.5,0,75
+2026-07-08,Arroz 5kg,Alimentos,6.0,0,92
+2026-07-08,Cafe molido,Alimentos,4.2,0,32
+2026-07-08,Detergente,Limpieza,5.0,0,21
+2026-07-08,Jabon,Limpieza,1.2,0,46
+2026-07-08,Sarten,Hogar,22.0,0,5
+2026-07-08,Olla grande,Hogar,35.0,0,0
+2026-07-08,Licuadora,Electro,60.0,0,2
+2026-07-09,Aceite de oliva,Alimentos,8.5,0,73
+2026-07-09,Arroz 5kg,Alimentos,6.0,0,67
+2026-07-09,Cafe molido,Alimentos,4.2,0,44
+2026-07-09,Detergente,Limpieza,5.0,0,34
+2026-07-09,Jabon,Limpieza,1.2,0,33
+2026-07-09,Sarten,Hogar,22.0,0,5
+2026-07-09,Olla grande,Hogar,35.0,0,1
+2026-07-09,Licuadora,Electro,60.0,0,0
+2026-07-10,Aceite de oliva,Alimentos,8.5,0,51
+2026-07-10,Arroz 5kg,Alimentos,6.0,0,100
+2026-07-10,Cafe molido,Alimentos,4.2,0,45
+2026-07-10,Detergente,Limpieza,5.0,0,29
+2026-07-10,Jabon,Limpieza,1.2,0,36
+2026-07-10,Sarten,Hogar,22.0,0,3
+2026-07-10,Olla grande,Hogar,35.0,0,1
+2026-07-10,Licuadora,Electro,60.0,0,1
+2026-07-11,Aceite de oliva,Alimentos,8.5,0,76
+2026-07-11,Arroz 5kg,Alimentos,6.0,0,103
+2026-07-11,Cafe molido,Alimentos,4.2,0,61
+2026-07-11,Detergente,Limpieza,5.0,0,40
+2026-07-11,Jabon,Limpieza,1.2,0,58
+2026-07-11,Sarten,Hogar,22.0,0,5
+2026-07-11,Olla grande,Hogar,35.0,0,3
+2026-07-11,Licuadora,Electro,60.0,0,3
+2026-07-12,Aceite de oliva,Alimentos,8.5,0,57
+2026-07-12,Arroz 5kg,Alimentos,6.0,0,96
+2026-07-12,Cafe molido,Alimentos,4.2,0,68
+2026-07-12,Detergente,Limpieza,4.25,1,52
+2026-07-12,Jabon,Limpieza,1.2,0,41
+2026-07-12,Sarten,Hogar,22.0,0,6
+2026-07-12,Olla grande,Hogar,35.0,0,0
+2026-07-12,Licuadora,Electro,60.0,0,3
+2026-07-13,Aceite de oliva,Alimentos,8.5,0,60
+2026-07-13,Arroz 5kg,Alimentos,6.0,0,80
+2026-07-13,Cafe molido,Alimentos,4.2,0,41
+2026-07-13,Detergente,Limpieza,5.0,0,29
+2026-07-13,Jabon,Limpieza,1.2,0,31
+2026-07-13,Sarten,Hogar,22.0,0,3
+2026-07-13,Olla grande,Hogar,29.75,1,2
+2026-07-13,Licuadora,Electro,60.0,0,3
+2026-07-14,Aceite de oliva,Alimentos,8.5,0,71
+2026-07-14,Arroz 5kg,Alimentos,6.0,0,86
+2026-07-14,Cafe molido,Alimentos,4.2,0,53
+2026-07-14,Detergente,Limpieza,5.0,0,29
+2026-07-14,Jabon,Limpieza,1.2,0,37
+2026-07-14,Sarten,Hogar,22.0,0,2
+2026-07-14,Olla grande,Hogar,29.75,1,0
+2026-07-14,Licuadora,Electro,60.0,0,1
+2026-07-15,Aceite de oliva,Alimentos,8.5,0,64
+2026-07-15,Arroz 5kg,Alimentos,6.0,0,74
+2026-07-15,Cafe molido,Alimentos,4.2,0,52
+2026-07-15,Detergente,Limpieza,5.0,0,33
+2026-07-15,Jabon,Limpieza,1.2,0,36
+2026-07-15,Sarten,Hogar,22.0,0,1
+2026-07-15,Olla grande,Hogar,35.0,0,1
+2026-07-15,Licuadora,Electro,51.0,1,4
+2026-07-16,Aceite de oliva,Alimentos,8.5,0,67
+2026-07-16,Arroz 5kg,Alimentos,6.0,0,93
+2026-07-16,Cafe molido,Alimentos,4.2,0,56
+2026-07-16,Detergente,Limpieza,5.0,0,38
+2026-07-16,Jabon,Limpieza,1.2,0,42
+2026-07-16,Sarten,Hogar,22.0,0,3
+2026-07-16,Olla grande,Hogar,35.0,0,1
+2026-07-16,Licuadora,Electro,60.0,0,2
+2026-07-17,Aceite de oliva,Alimentos,8.5,0,81
+2026-07-17,Arroz 5kg,Alimentos,6.0,0,94
+2026-07-17,Cafe molido,Alimentos,3.57,1,59
+2026-07-17,Detergente,Limpieza,5.0,0,24
+2026-07-17,Jabon,Limpieza,1.2,0,40
+2026-07-17,Sarten,Hogar,22.0,0,4
+2026-07-17,Olla grande,Hogar,35.0,0,1
+2026-07-17,Licuadora,Electro,51.0,1,0
+2026-07-18,Aceite de oliva,Alimentos,8.5,0,92
+2026-07-18,Arroz 5kg,Alimentos,6.0,0,124
+2026-07-18,Cafe molido,Alimentos,4.2,0,68
+2026-07-18,Detergente,Limpieza,5.0,0,48
+2026-07-18,Jabon,Limpieza,1.2,0,35
+2026-07-18,Sarten,Hogar,22.0,0,5
+2026-07-18,Olla grande,Hogar,35.0,0,3
+2026-07-18,Licuadora,Electro,60.0,0,1
+2026-07-19,Aceite de oliva,Alimentos,8.5,0,85
+2026-07-19,Arroz 5kg,Alimentos,6.0,0,116
+2026-07-19,Cafe molido,Alimentos,4.2,0,58
+2026-07-19,Detergente,Limpieza,4.25,1,58
+2026-07-19,Jabon,Limpieza,1.2,0,55
+2026-07-19,Sarten,Hogar,22.0,0,6
+2026-07-19,Olla grande,Hogar,35.0,0,4
+2026-07-19,Licuadora,Electro,60.0,0,1
+2026-07-20,Aceite de oliva,Alimentos,8.5,0,52
+2026-07-20,Arroz 5kg,Alimentos,6.0,0,89
+2026-07-20,Cafe molido,Alimentos,4.2,0,45
+2026-07-20,Detergente,Limpieza,4.25,1,38
+2026-07-20,Jabon,Limpieza,1.2,0,44
+2026-07-20,Sarten,Hogar,18.7,1,3
+2026-07-20,Olla grande,Hogar,35.0,0,1
+2026-07-20,Licuadora,Electro,60.0,0,1
+2026-07-21,Aceite de oliva,Alimentos,8.5,0,59
+2026-07-21,Arroz 5kg,Alimentos,6.0,0,71
+2026-07-21,Cafe molido,Alimentos,4.2,0,39
+2026-07-21,Detergente,Limpieza,5.0,0,32
+2026-07-21,Jabon,Limpieza,1.2,0,46
+2026-07-21,Sarten,Hogar,22.0,0,4
+2026-07-21,Olla grande,Hogar,35.0,0,1
+2026-07-21,Licuadora,Electro,60.0,0,2
+2026-07-22,Aceite de oliva,Alimentos,8.5,0,85
+2026-07-22,Arroz 5kg,Alimentos,6.0,0,78
+2026-07-22,Cafe molido,Alimentos,4.2,0,46
+2026-07-22,Detergente,Limpieza,5.0,0,29
+2026-07-22,Jabon,Limpieza,1.2,0,55
+2026-07-22,Sarten,Hogar,22.0,0,5
+2026-07-22,Olla grande,Hogar,35.0,0,2
+2026-07-22,Licuadora,Electro,60.0,0,1
+2026-07-23,Aceite de oliva,Alimentos,8.5,0,66
+2026-07-23,Arroz 5kg,Alimentos,6.0,0,73
+2026-07-23,Cafe molido,Alimentos,4.2,0,61
+2026-07-23,Detergente,Limpieza,5.0,0,26
+2026-07-23,Jabon,Limpieza,1.2,0,40
+2026-07-23,Sarten,Hogar,22.0,0,2
+2026-07-23,Olla grande,Hogar,35.0,0,0
+2026-07-23,Licuadora,Electro,60.0,0,3
+2026-07-24,Aceite de oliva,Alimentos,8.5,0,58
+2026-07-24,Arroz 5kg,Alimentos,6.0,0,85
+2026-07-24,Cafe molido,Alimentos,4.2,0,48
+2026-07-24,Detergente,Limpieza,5.0,0,26
+2026-07-24,Jabon,Limpieza,1.2,0,36
+2026-07-24,Sarten,Hogar,22.0,0,3
+2026-07-24,Olla grande,Hogar,35.0,0,4
+2026-07-24,Licuadora,Electro,60.0,0,0
+2026-07-25,Aceite de oliva,Alimentos,8.5,0,95
+2026-07-25,Arroz 5kg,Alimentos,6.0,0,110
+2026-07-25,Cafe molido,Alimentos,4.2,0,66
+2026-07-25,Detergente,Limpieza,5.0,0,47
+2026-07-25,Jabon,Limpieza,1.2,0,39
+2026-07-25,Sarten,Hogar,22.0,0,7
+2026-07-25,Olla grande,Hogar,35.0,0,1
+2026-07-25,Licuadora,Electro,60.0,0,1
+2026-07-26,Aceite de oliva,Alimentos,8.5,0,84
+2026-07-26,Arroz 5kg,Alimentos,6.0,0,120
+2026-07-26,Cafe molido,Alimentos,4.2,0,65
+2026-07-26,Detergente,Limpieza,5.0,0,29
+2026-07-26,Jabon,Limpieza,1.2,0,42
+2026-07-26,Sarten,Hogar,22.0,0,5
+2026-07-26,Olla grande,Hogar,35.0,0,2
+2026-07-26,Licuadora,Electro,60.0,0,2
+2026-07-27,Aceite de oliva,Alimentos,8.5,0,63
+2026-07-27,Arroz 5kg,Alimentos,6.0,0,82
+2026-07-27,Cafe molido,Alimentos,4.2,0,41
+2026-07-27,Detergente,Limpieza,4.25,1,44
+2026-07-27,Jabon,Limpieza,1.2,0,49
+2026-07-27,Sarten,Hogar,22.0,0,2
+2026-07-27,Olla grande,Hogar,35.0,0,3
+2026-07-27,Licuadora,Electro,60.0,0,2
+2026-07-28,Aceite de oliva,Alimentos,8.5,0,64
+2026-07-28,Arroz 5kg,Alimentos,6.0,0,87
+2026-07-28,Cafe molido,Alimentos,4.2,0,49
+2026-07-28,Detergente,Limpieza,5.0,0,40
+2026-07-28,Jabon,Limpieza,1.2,0,40
+2026-07-28,Sarten,Hogar,22.0,0,1
+2026-07-28,Olla grande,Hogar,35.0,0,0
+2026-07-28,Licuadora,Electro,60.0,0,3
+2026-07-29,Aceite de oliva,Alimentos,8.5,0,55
+2026-07-29,Arroz 5kg,Alimentos,6.0,0,86
+2026-07-29,Cafe molido,Alimentos,4.2,0,42
+2026-07-29,Detergente,Limpieza,5.0,0,25
+2026-07-29,Jabon,Limpieza,1.2,0,45
+2026-07-29,Sarten,Hogar,22.0,0,5
+2026-07-29,Olla grande,Hogar,35.0,0,0
+2026-07-29,Licuadora,Electro,60.0,0,1
+2026-07-30,Aceite de oliva,Alimentos,7.22,1,73
+2026-07-30,Arroz 5kg,Alimentos,6.0,0,77
+2026-07-30,Cafe molido,Alimentos,4.2,0,44
+2026-07-30,Detergente,Limpieza,5.0,0,36
+2026-07-30,Jabon,Limpieza,1.2,0,37
+2026-07-30,Sarten,Hogar,22.0,0,3
+2026-07-30,Olla grande,Hogar,35.0,0,1
+2026-07-30,Licuadora,Electro,60.0,0,2
+2026-07-31,Aceite de oliva,Alimentos,8.5,0,65
+2026-07-31,Arroz 5kg,Alimentos,5.1,1,132
+2026-07-31,Cafe molido,Alimentos,3.57,1,72
+2026-07-31,Detergente,Limpieza,5.0,0,37
+2026-07-31,Jabon,Limpieza,1.2,0,44
+2026-07-31,Sarten,Hogar,22.0,0,2
+2026-07-31,Olla grande,Hogar,29.75,1,1
+2026-07-31,Licuadora,Electro,60.0,0,1
+2026-08-01,Aceite de oliva,Alimentos,8.5,0,92
+2026-08-01,Arroz 5kg,Alimentos,6.0,0,121
+2026-08-01,Cafe molido,Alimentos,4.2,0,63
+2026-08-01,Detergente,Limpieza,5.0,0,31
+2026-08-01,Jabon,Limpieza,1.2,0,48
+2026-08-01,Sarten,Hogar,22.0,0,2
+2026-08-01,Olla grande,Hogar,35.0,0,1
+2026-08-01,Licuadora,Electro,60.0,0,2
+2026-08-02,Aceite de oliva,Alimentos,8.5,0,79
+2026-08-02,Arroz 5kg,Alimentos,6.0,0,129
+2026-08-02,Cafe molido,Alimentos,4.2,0,67
+2026-08-02,Detergente,Limpieza,5.0,0,40
+2026-08-02,Jabon,Limpieza,1.2,0,47
+2026-08-02,Sarten,Hogar,22.0,0,1
+2026-08-02,Olla grande,Hogar,35.0,0,0
+2026-08-02,Licuadora,Electro,60.0,0,4
+2026-08-03,Aceite de oliva,Alimentos,8.5,0,62
+2026-08-03,Arroz 5kg,Alimentos,6.0,0,93
+2026-08-03,Cafe molido,Alimentos,4.2,0,52
+2026-08-03,Detergente,Limpieza,5.0,0,43
+2026-08-03,Jabon,Limpieza,1.2,0,46
+2026-08-03,Sarten,Hogar,18.7,1,5
+2026-08-03,Olla grande,Hogar,35.0,0,1
+2026-08-03,Licuadora,Electro,60.0,0,0
+2026-08-04,Aceite de oliva,Alimentos,8.5,0,67
+2026-08-04,Arroz 5kg,Alimentos,6.0,0,75
+2026-08-04,Cafe molido,Alimentos,4.2,0,60
+2026-08-04,Detergente,Limpieza,5.0,0,36
+2026-08-04,Jabon,Limpieza,1.2,0,42
+2026-08-04,Sarten,Hogar,22.0,0,5
+2026-08-04,Olla grande,Hogar,35.0,0,2
+2026-08-04,Licuadora,Electro,60.0,0,1
+2026-08-05,Aceite de oliva,Alimentos,8.5,0,61
+2026-08-05,Arroz 5kg,Alimentos,6.0,0,92
+2026-08-05,Cafe molido,Alimentos,4.2,0,45
+2026-08-05,Detergente,Limpieza,5.0,0,29
+2026-08-05,Jabon,Limpieza,1.2,0,39
+2026-08-05,Sarten,Hogar,22.0,0,2
+2026-08-05,Olla grande,Hogar,35.0,0,1
+2026-08-05,Licuadora,Electro,60.0,0,1
+2026-08-06,Aceite de oliva,Alimentos,8.5,0,62
+2026-08-06,Arroz 5kg,Alimentos,6.0,0,101
+2026-08-06,Cafe molido,Alimentos,4.2,0,49
+2026-08-06,Detergente,Limpieza,5.0,0,27
+2026-08-06,Jabon,Limpieza,1.2,0,47
+2026-08-06,Sarten,Hogar,22.0,0,3
+2026-08-06,Olla grande,Hogar,35.0,0,3
+2026-08-06,Licuadora,Electro,60.0,0,2
+2026-08-07,Aceite de oliva,Alimentos,8.5,0,58
+2026-08-07,Arroz 5kg,Alimentos,6.0,0,96
+2026-08-07,Cafe molido,Alimentos,3.57,1,56
+2026-08-07,Detergente,Limpieza,5.0,0,22
+2026-08-07,Jabon,Limpieza,1.2,0,43
+2026-08-07,Sarten,Hogar,22.0,0,0
+2026-08-07,Olla grande,Hogar,35.0,0,1
+2026-08-07,Licuadora,Electro,60.0,0,2
+2026-08-08,Aceite de oliva,Alimentos,7.22,1,125
+2026-08-08,Arroz 5kg,Alimentos,6.0,0,116
+2026-08-08,Cafe molido,Alimentos,4.2,0,67
+2026-08-08,Detergente,Limpieza,5.0,0,36
+2026-08-08,Jabon,Limpieza,1.2,0,51
+2026-08-08,Sarten,Hogar,22.0,0,4
+2026-08-08,Olla grande,Hogar,35.0,0,6
+2026-08-08,Licuadora,Electro,60.0,0,2
+2026-08-09,Aceite de oliva,Alimentos,8.5,0,98
+2026-08-09,Arroz 5kg,Alimentos,6.0,0,121
+2026-08-09,Cafe molido,Alimentos,4.2,0,66
+2026-08-09,Detergente,Limpieza,5.0,0,45
+2026-08-09,Jabon,Limpieza,1.2,0,50
+2026-08-09,Sarten,Hogar,22.0,0,5
+2026-08-09,Olla grande,Hogar,35.0,0,0
+2026-08-09,Licuadora,Electro,60.0,0,3
+2026-08-10,Aceite de oliva,Alimentos,8.5,0,72
+2026-08-10,Arroz 5kg,Alimentos,6.0,0,96
+2026-08-10,Cafe molido,Alimentos,4.2,0,37
+2026-08-10,Detergente,Limpieza,5.0,0,28
+2026-08-10,Jabon,Limpieza,1.2,0,27
+2026-08-10,Sarten,Hogar,22.0,0,4
+2026-08-10,Olla grande,Hogar,35.0,0,0
+2026-08-10,Licuadora,Electro,60.0,0,1
+2026-08-11,Aceite de oliva,Alimentos,7.22,1,93
+2026-08-11,Arroz 5kg,Alimentos,6.0,0,81
+2026-08-11,Cafe molido,Alimentos,4.2,0,40
+2026-08-11,Detergente,Limpieza,5.0,0,24
+2026-08-11,Jabon,Limpieza,1.2,0,52
+2026-08-11,Sarten,Hogar,22.0,0,0
+2026-08-11,Olla grande,Hogar,35.0,0,2
+2026-08-11,Licuadora,Electro,60.0,0,3
+2026-08-12,Aceite de oliva,Alimentos,8.5,0,63
+2026-08-12,Arroz 5kg,Alimentos,6.0,0,86
+2026-08-12,Cafe molido,Alimentos,4.2,0,40
+2026-08-12,Detergente,Limpieza,5.0,0,33
+2026-08-12,Jabon,Limpieza,1.2,0,57
+2026-08-12,Sarten,Hogar,22.0,0,2
+2026-08-12,Olla grande,Hogar,35.0,0,2
+2026-08-12,Licuadora,Electro,60.0,0,2
+2026-08-13,Aceite de oliva,Alimentos,8.5,0,66
+2026-08-13,Arroz 5kg,Alimentos,6.0,0,107
+2026-08-13,Cafe molido,Alimentos,4.2,0,46
+2026-08-13,Detergente,Limpieza,5.0,0,31
+2026-08-13,Jabon,Limpieza,1.2,0,39
+2026-08-13,Sarten,Hogar,22.0,0,6
+2026-08-13,Olla grande,Hogar,35.0,0,0
+2026-08-13,Licuadora,Electro,60.0,0,3
+2026-08-14,Aceite de oliva,Alimentos,8.5,0,54
+2026-08-14,Arroz 5kg,Alimentos,6.0,0,98
+2026-08-14,Cafe molido,Alimentos,4.2,0,34
+2026-08-14,Detergente,Limpieza,5.0,0,21
+2026-08-14,Jabon,Limpieza,1.2,0,44
+2026-08-14,Sarten,Hogar,22.0,0,3
+2026-08-14,Olla grande,Hogar,35.0,0,1
+2026-08-14,Licuadora,Electro,60.0,0,1
+2026-08-15,Aceite de oliva,Alimentos,8.5,0,105
+2026-08-15,Arroz 5kg,Alimentos,6.0,0,125
+2026-08-15,Cafe molido,Alimentos,4.2,0,57
+2026-08-15,Detergente,Limpieza,5.0,0,44
+2026-08-15,Jabon,Limpieza,1.2,0,52
+2026-08-15,Sarten,Hogar,22.0,0,2
+2026-08-15,Olla grande,Hogar,35.0,0,0
+2026-08-15,Licuadora,Electro,51.0,1,5
+2026-08-16,Aceite de oliva,Alimentos,8.5,0,84
+2026-08-16,Arroz 5kg,Alimentos,6.0,0,144
+2026-08-16,Cafe molido,Alimentos,4.2,0,68
+2026-08-16,Detergente,Limpieza,5.0,0,30
+2026-08-16,Jabon,Limpieza,1.2,0,61
+2026-08-16,Sarten,Hogar,18.7,1,5
+2026-08-16,Olla grande,Hogar,35.0,0,4
+2026-08-16,Licuadora,Electro,60.0,0,3
+2026-08-17,Aceite de oliva,Alimentos,8.5,0,62
+2026-08-17,Arroz 5kg,Alimentos,5.1,1,133
+2026-08-17,Cafe molido,Alimentos,4.2,0,55
+2026-08-17,Detergente,Limpieza,5.0,0,39
+2026-08-17,Jabon,Limpieza,1.2,0,40
+2026-08-17,Sarten,Hogar,22.0,0,4
+2026-08-17,Olla grande,Hogar,35.0,0,2
+2026-08-17,Licuadora,Electro,60.0,0,2
+2026-08-18,Aceite de oliva,Alimentos,8.5,0,64
+2026-08-18,Arroz 5kg,Alimentos,5.1,1,121
+2026-08-18,Cafe molido,Alimentos,4.2,0,53
+2026-08-18,Detergente,Limpieza,5.0,0,25
+2026-08-18,Jabon,Limpieza,1.2,0,46
+2026-08-18,Sarten,Hogar,22.0,0,5
+2026-08-18,Olla grande,Hogar,35.0,0,0
+2026-08-18,Licuadora,Electro,60.0,0,0
+2026-08-19,Aceite de oliva,Alimentos,8.5,0,52
+2026-08-19,Arroz 5kg,Alimentos,6.0,0,92
+2026-08-19,Cafe molido,Alimentos,4.2,0,41
+2026-08-19,Detergente,Limpieza,4.25,1,41
+2026-08-19,Jabon,Limpieza,1.2,0,52
+2026-08-19,Sarten,Hogar,22.0,0,1
+2026-08-19,Olla grande,Hogar,35.0,0,0
+2026-08-19,Licuadora,Electro,60.0,0,2
+2026-08-20,Aceite de oliva,Alimentos,8.5,0,66
+2026-08-20,Arroz 5kg,Alimentos,6.0,0,86
+2026-08-20,Cafe molido,Alimentos,4.2,0,52
+2026-08-20,Detergente,Limpieza,5.0,0,33
+2026-08-20,Jabon,Limpieza,1.2,0,44
+2026-08-20,Sarten,Hogar,22.0,0,5
+2026-08-20,Olla grande,Hogar,35.0,0,2
+2026-08-20,Licuadora,Electro,60.0,0,1
+2026-08-21,Aceite de oliva,Alimentos,8.5,0,52
+2026-08-21,Arroz 5kg,Alimentos,6.0,0,88
+2026-08-21,Cafe molido,Alimentos,4.2,0,40
+2026-08-21,Detergente,Limpieza,5.0,0,24
+2026-08-21,Jabon,Limpieza,1.2,0,49
+2026-08-21,Sarten,Hogar,22.0,0,1
+2026-08-21,Olla grande,Hogar,35.0,0,1
+2026-08-21,Licuadora,Electro,60.0,0,5
+2026-08-22,Aceite de oliva,Alimentos,8.5,0,78
+2026-08-22,Arroz 5kg,Alimentos,5.1,1,158
+2026-08-22,Cafe molido,Alimentos,4.2,0,56
+2026-08-22,Detergente,Limpieza,5.0,0,33
+2026-08-22,Jabon,Limpieza,1.2,0,60
+2026-08-22,Sarten,Hogar,22.0,0,3
+2026-08-22,Olla grande,Hogar,29.75,1,2
+2026-08-22,Licuadora,Electro,60.0,0,2
+2026-08-23,Aceite de oliva,Alimentos,8.5,0,79
+2026-08-23,Arroz 5kg,Alimentos,6.0,0,104
+2026-08-23,Cafe molido,Alimentos,4.2,0,62
+2026-08-23,Detergente,Limpieza,5.0,0,41
+2026-08-23,Jabon,Limpieza,1.2,0,42
+2026-08-23,Sarten,Hogar,22.0,0,1
+2026-08-23,Olla grande,Hogar,35.0,0,2
+2026-08-23,Licuadora,Electro,60.0,0,2
+2026-08-24,Aceite de oliva,Alimentos,8.5,0,81
+2026-08-24,Arroz 5kg,Alimentos,6.0,0,58
+2026-08-24,Cafe molido,Alimentos,4.2,0,72
+2026-08-24,Detergente,Limpieza,5.0,0,23
+2026-08-24,Jabon,Limpieza,1.2,0,37
+2026-08-24,Sarten,Hogar,22.0,0,2
+2026-08-24,Olla grande,Hogar,29.75,1,3
+2026-08-24,Licuadora,Electro,51.0,1,1
+2026-08-25,Aceite de oliva,Alimentos,8.5,0,63
+2026-08-25,Arroz 5kg,Alimentos,6.0,0,83
+2026-08-25,Cafe molido,Alimentos,4.2,0,61
+2026-08-25,Detergente,Limpieza,5.0,0,29
+2026-08-25,Jabon,Limpieza,1.2,0,34
+2026-08-25,Sarten,Hogar,22.0,0,0
+2026-08-25,Olla grande,Hogar,35.0,0,1
+2026-08-25,Licuadora,Electro,60.0,0,3
+2026-08-26,Aceite de oliva,Alimentos,8.5,0,61
+2026-08-26,Arroz 5kg,Alimentos,6.0,0,99
+2026-08-26,Cafe molido,Alimentos,4.2,0,60
+2026-08-26,Detergente,Limpieza,5.0,0,22
+2026-08-26,Jabon,Limpieza,1.2,0,34
+2026-08-26,Sarten,Hogar,18.7,1,4
+2026-08-26,Olla grande,Hogar,35.0,0,2
+2026-08-26,Licuadora,Electro,60.0,0,3
+2026-08-27,Aceite de oliva,Alimentos,8.5,0,81
+2026-08-27,Arroz 5kg,Alimentos,6.0,0,75
+2026-08-27,Cafe molido,Alimentos,3.57,1,80
+2026-08-27,Detergente,Limpieza,5.0,0,25
+2026-08-27,Jabon,Limpieza,1.2,0,45
+2026-08-27,Sarten,Hogar,22.0,0,9
+2026-08-27,Olla grande,Hogar,29.75,1,5
+2026-08-27,Licuadora,Electro,60.0,0,0
+2026-08-28,Aceite de oliva,Alimentos,8.5,0,76
+2026-08-28,Arroz 5kg,Alimentos,6.0,0,97
+2026-08-28,Cafe molido,Alimentos,4.2,0,54
+2026-08-28,Detergente,Limpieza,5.0,0,25
+2026-08-28,Jabon,Limpieza,1.2,0,37
+2026-08-28,Sarten,Hogar,22.0,0,2
+2026-08-28,Olla grande,Hogar,35.0,0,2
+2026-08-28,Licuadora,Electro,60.0,0,0
+2026-08-29,Aceite de oliva,Alimentos,8.5,0,85
+2026-08-29,Arroz 5kg,Alimentos,6.0,0,134
+2026-08-29,Cafe molido,Alimentos,3.57,1,89
+2026-08-29,Detergente,Limpieza,5.0,0,31
+2026-08-29,Jabon,Limpieza,1.2,0,47
+2026-08-29,Sarten,Hogar,22.0,0,3
+2026-08-29,Olla grande,Hogar,35.0,0,4
+2026-08-29,Licuadora,Electro,60.0,0,2
+2026-08-30,Aceite de oliva,Alimentos,7.22,1,140
+2026-08-30,Arroz 5kg,Alimentos,6.0,0,133
+2026-08-30,Cafe molido,Alimentos,4.2,0,66
+2026-08-30,Detergente,Limpieza,5.0,0,32
+2026-08-30,Jabon,Limpieza,1.2,0,43
+2026-08-30,Sarten,Hogar,22.0,0,5
+2026-08-30,Olla grande,Hogar,35.0,0,4
+2026-08-30,Licuadora,Electro,51.0,1,3
+2026-08-31,Aceite de oliva,Alimentos,8.5,0,58
+2026-08-31,Arroz 5kg,Alimentos,6.0,0,95
+2026-08-31,Cafe molido,Alimentos,4.2,0,35
+2026-08-31,Detergente,Limpieza,5.0,0,38
+2026-08-31,Jabon,Limpieza,1.2,0,35
+2026-08-31,Sarten,Hogar,22.0,0,2
+2026-08-31,Olla grande,Hogar,35.0,0,1
+2026-08-31,Licuadora,Electro,60.0,0,0
+2026-09-01,Aceite de oliva,Alimentos,8.5,0,57
+2026-09-01,Arroz 5kg,Alimentos,6.0,0,91
+2026-09-01,Cafe molido,Alimentos,4.2,0,55
+2026-09-01,Detergente,Limpieza,5.0,0,31
+2026-09-01,Jabon,Limpieza,1.2,0,38
+2026-09-01,Sarten,Hogar,22.0,0,4
+2026-09-01,Olla grande,Hogar,35.0,0,0
+2026-09-01,Licuadora,Electro,60.0,0,1
+2026-09-02,Aceite de oliva,Alimentos,8.5,0,55
+2026-09-02,Arroz 5kg,Alimentos,6.0,0,91
+2026-09-02,Cafe molido,Alimentos,4.2,0,54
+2026-09-02,Detergente,Limpieza,5.0,0,27
+2026-09-02,Jabon,Limpieza,1.2,0,38
+2026-09-02,Sarten,Hogar,18.7,1,2
+2026-09-02,Olla grande,Hogar,35.0,0,0
+2026-09-02,Licuadora,Electro,60.0,0,3
+2026-09-03,Aceite de oliva,Alimentos,8.5,0,64
+2026-09-03,Arroz 5kg,Alimentos,6.0,0,87
+2026-09-03,Cafe molido,Alimentos,4.2,0,55
+2026-09-03,Detergente,Limpieza,5.0,0,35
+2026-09-03,Jabon,Limpieza,1.2,0,38
+2026-09-03,Sarten,Hogar,22.0,0,2
+2026-09-03,Olla grande,Hogar,35.0,0,1
+2026-09-03,Licuadora,Electro,60.0,0,0
+2026-09-04,Aceite de oliva,Alimentos,8.5,0,64
+2026-09-04,Arroz 5kg,Alimentos,6.0,0,103
+2026-09-04,Cafe molido,Alimentos,3.57,1,85
+2026-09-04,Detergente,Limpieza,5.0,0,29
+2026-09-04,Jabon,Limpieza,1.2,0,31
+2026-09-04,Sarten,Hogar,22.0,0,3
+2026-09-04,Olla grande,Hogar,29.75,1,2
+2026-09-04,Licuadora,Electro,60.0,0,2
+2026-09-05,Aceite de oliva,Alimentos,8.5,0,74
+2026-09-05,Arroz 5kg,Alimentos,6.0,0,125
+2026-09-05,Cafe molido,Alimentos,4.2,0,67
+2026-09-05,Detergente,Limpieza,5.0,0,38
+2026-09-05,Jabon,Limpieza,1.2,0,56
+2026-09-05,Sarten,Hogar,22.0,0,7
+2026-09-05,Olla grande,Hogar,35.0,0,2
+2026-09-05,Licuadora,Electro,51.0,1,2
+2026-09-06,Aceite de oliva,Alimentos,8.5,0,90
+2026-09-06,Arroz 5kg,Alimentos,6.0,0,107
+2026-09-06,Cafe molido,Alimentos,4.2,0,55
+2026-09-06,Detergente,Limpieza,5.0,0,32
+2026-09-06,Jabon,Limpieza,1.2,0,51
+2026-09-06,Sarten,Hogar,22.0,0,5
+2026-09-06,Olla grande,Hogar,35.0,0,4
+2026-09-06,Licuadora,Electro,60.0,0,3
+2026-09-07,Aceite de oliva,Alimentos,8.5,0,72
+2026-09-07,Arroz 5kg,Alimentos,5.1,1,125
+2026-09-07,Cafe molido,Alimentos,4.2,0,45
+2026-09-07,Detergente,Limpieza,5.0,0,28
+2026-09-07,Jabon,Limpieza,1.2,0,34
+2026-09-07,Sarten,Hogar,22.0,0,4
+2026-09-07,Olla grande,Hogar,35.0,0,3
+2026-09-07,Licuadora,Electro,60.0,0,2
+2026-09-08,Aceite de oliva,Alimentos,8.5,0,69
+2026-09-08,Arroz 5kg,Alimentos,6.0,0,82
+2026-09-08,Cafe molido,Alimentos,4.2,0,46
+2026-09-08,Detergente,Limpieza,5.0,0,23
+2026-09-08,Jabon,Limpieza,1.2,0,31
+2026-09-08,Sarten,Hogar,22.0,0,3
+2026-09-08,Olla grande,Hogar,35.0,0,3
+2026-09-08,Licuadora,Electro,60.0,0,1
+2026-09-09,Aceite de oliva,Alimentos,8.5,0,81
+2026-09-09,Arroz 5kg,Alimentos,6.0,0,96
+2026-09-09,Cafe molido,Alimentos,4.2,0,42
+2026-09-09,Detergente,Limpieza,5.0,0,29
+2026-09-09,Jabon,Limpieza,1.2,0,32
+2026-09-09,Sarten,Hogar,22.0,0,4
+2026-09-09,Olla grande,Hogar,35.0,0,1
+2026-09-09,Licuadora,Electro,60.0,0,1
+2026-09-10,Aceite de oliva,Alimentos,7.22,1,84
+2026-09-10,Arroz 5kg,Alimentos,6.0,0,88
+2026-09-10,Cafe molido,Alimentos,4.2,0,41
+2026-09-10,Detergente,Limpieza,5.0,0,36
+2026-09-10,Jabon,Limpieza,1.2,0,32
+2026-09-10,Sarten,Hogar,22.0,0,2
+2026-09-10,Olla grande,Hogar,35.0,0,3
+2026-09-10,Licuadora,Electro,60.0,0,1
+2026-09-11,Aceite de oliva,Alimentos,8.5,0,57
+2026-09-11,Arroz 5kg,Alimentos,6.0,0,101
+2026-09-11,Cafe molido,Alimentos,4.2,0,56
+2026-09-11,Detergente,Limpieza,5.0,0,24
+2026-09-11,Jabon,Limpieza,1.2,0,43
+2026-09-11,Sarten,Hogar,22.0,0,5
+2026-09-11,Olla grande,Hogar,35.0,0,1
+2026-09-11,Licuadora,Electro,60.0,0,0
+2026-09-12,Aceite de oliva,Alimentos,8.5,0,93
+2026-09-12,Arroz 5kg,Alimentos,6.0,0,114
+2026-09-12,Cafe molido,Alimentos,3.57,1,85
+2026-09-12,Detergente,Limpieza,5.0,0,42
+2026-09-12,Jabon,Limpieza,1.2,0,39
+2026-09-12,Sarten,Hogar,22.0,0,3
+2026-09-12,Olla grande,Hogar,35.0,0,3
+2026-09-12,Licuadora,Electro,60.0,0,2
+2026-09-13,Aceite de oliva,Alimentos,8.5,0,98
+2026-09-13,Arroz 5kg,Alimentos,6.0,0,104
+2026-09-13,Cafe molido,Alimentos,4.2,0,75
+2026-09-13,Detergente,Limpieza,5.0,0,39
+2026-09-13,Jabon,Limpieza,1.02,1,63
+2026-09-13,Sarten,Hogar,22.0,0,2
+2026-09-13,Olla grande,Hogar,35.0,0,4
+2026-09-13,Licuadora,Electro,60.0,0,2
+2026-09-14,Aceite de oliva,Alimentos,8.5,0,54
+2026-09-14,Arroz 5kg,Alimentos,6.0,0,88
+2026-09-14,Cafe molido,Alimentos,4.2,0,41
+2026-09-14,Detergente,Limpieza,4.25,1,43
+2026-09-14,Jabon,Limpieza,1.2,0,51
+2026-09-14,Sarten,Hogar,22.0,0,4
+2026-09-14,Olla grande,Hogar,35.0,0,2
+2026-09-14,Licuadora,Electro,60.0,0,3
+2026-09-15,Aceite de oliva,Alimentos,8.5,0,77
+2026-09-15,Arroz 5kg,Alimentos,6.0,0,86
+2026-09-15,Cafe molido,Alimentos,3.57,1,91
+2026-09-15,Detergente,Limpieza,5.0,0,21
+2026-09-15,Jabon,Limpieza,1.2,0,45
+2026-09-15,Sarten,Hogar,22.0,0,0
+2026-09-15,Olla grande,Hogar,35.0,0,3
+2026-09-15,Licuadora,Electro,60.0,0,3
+2026-09-16,Aceite de oliva,Alimentos,8.5,0,71
+2026-09-16,Arroz 5kg,Alimentos,6.0,0,105
+2026-09-16,Cafe molido,Alimentos,4.2,0,47
+2026-09-16,Detergente,Limpieza,5.0,0,30
+2026-09-16,Jabon,Limpieza,1.02,1,63
+2026-09-16,Sarten,Hogar,22.0,0,6
+2026-09-16,Olla grande,Hogar,35.0,0,4
+2026-09-16,Licuadora,Electro,51.0,1,3
+2026-09-17,Aceite de oliva,Alimentos,8.5,0,68
+2026-09-17,Arroz 5kg,Alimentos,6.0,0,72
+2026-09-17,Cafe molido,Alimentos,4.2,0,57
+2026-09-17,Detergente,Limpieza,5.0,0,26
+2026-09-17,Jabon,Limpieza,1.2,0,50
+2026-09-17,Sarten,Hogar,22.0,0,3
+2026-09-17,Olla grande,Hogar,29.75,1,0
+2026-09-17,Licuadora,Electro,60.0,0,3
+2026-09-18,Aceite de oliva,Alimentos,8.5,0,73
+2026-09-18,Arroz 5kg,Alimentos,6.0,0,90
+2026-09-18,Cafe molido,Alimentos,4.2,0,51
+2026-09-18,Detergente,Limpieza,5.0,0,28
+2026-09-18,Jabon,Limpieza,1.2,0,42
+2026-09-18,Sarten,Hogar,22.0,0,3
+2026-09-18,Olla grande,Hogar,35.0,0,0
+2026-09-18,Licuadora,Electro,51.0,1,4
+2026-09-19,Aceite de oliva,Alimentos,8.5,0,74
+2026-09-19,Arroz 5kg,Alimentos,6.0,0,128
+2026-09-19,Cafe molido,Alimentos,4.2,0,60
+2026-09-19,Detergente,Limpieza,5.0,0,31
+2026-09-19,Jabon,Limpieza,1.2,0,47
+2026-09-19,Sarten,Hogar,22.0,0,5
+2026-09-19,Olla grande,Hogar,35.0,0,6
+2026-09-19,Licuadora,Electro,60.0,0,3
+2026-09-20,Aceite de oliva,Alimentos,8.5,0,79
+2026-09-20,Arroz 5kg,Alimentos,6.0,0,100
+2026-09-20,Cafe molido,Alimentos,4.2,0,69
+2026-09-20,Detergente,Limpieza,5.0,0,40
+2026-09-20,Jabon,Limpieza,1.2,0,45
+2026-09-20,Sarten,Hogar,22.0,0,7
+2026-09-20,Olla grande,Hogar,29.75,1,1
+2026-09-20,Licuadora,Electro,60.0,0,3
+2026-09-21,Aceite de oliva,Alimentos,8.5,0,64
+2026-09-21,Arroz 5kg,Alimentos,6.0,0,89
+2026-09-21,Cafe molido,Alimentos,3.57,1,59
+2026-09-21,Detergente,Limpieza,5.0,0,23
+2026-09-21,Jabon,Limpieza,1.2,0,40
+2026-09-21,Sarten,Hogar,22.0,0,2
+2026-09-21,Olla grande,Hogar,35.0,0,2
+2026-09-21,Licuadora,Electro,60.0,0,2
+2026-09-22,Aceite de oliva,Alimentos,7.22,1,85
+2026-09-22,Arroz 5kg,Alimentos,6.0,0,95
+2026-09-22,Cafe molido,Alimentos,4.2,0,46
+2026-09-22,Detergente,Limpieza,5.0,0,25
+2026-09-22,Jabon,Limpieza,1.2,0,44
+2026-09-22,Sarten,Hogar,22.0,0,5
+2026-09-22,Olla grande,Hogar,29.75,1,4
+2026-09-22,Licuadora,Electro,60.0,0,2
+2026-09-23,Aceite de oliva,Alimentos,8.5,0,65
+2026-09-23,Arroz 5kg,Alimentos,6.0,0,106
+2026-09-23,Cafe molido,Alimentos,4.2,0,46
+2026-09-23,Detergente,Limpieza,5.0,0,15
+2026-09-23,Jabon,Limpieza,1.2,0,36
+2026-09-23,Sarten,Hogar,22.0,0,0
+2026-09-23,Olla grande,Hogar,35.0,0,2
+2026-09-23,Licuadora,Electro,51.0,1,2
+2026-09-24,Aceite de oliva,Alimentos,8.5,0,75
+2026-09-24,Arroz 5kg,Alimentos,6.0,0,77
+2026-09-24,Cafe molido,Alimentos,4.2,0,52
+2026-09-24,Detergente,Limpieza,5.0,0,37
+2026-09-24,Jabon,Limpieza,1.2,0,26
+2026-09-24,Sarten,Hogar,18.7,1,4
+2026-09-24,Olla grande,Hogar,35.0,0,3
+2026-09-24,Licuadora,Electro,51.0,1,1
+2026-09-25,Aceite de oliva,Alimentos,8.5,0,63
+2026-09-25,Arroz 5kg,Alimentos,6.0,0,94
+2026-09-25,Cafe molido,Alimentos,4.2,0,43
+2026-09-25,Detergente,Limpieza,5.0,0,29
+2026-09-25,Jabon,Limpieza,1.2,0,36
+2026-09-25,Sarten,Hogar,22.0,0,5
+2026-09-25,Olla grande,Hogar,35.0,0,2
+2026-09-25,Licuadora,Electro,60.0,0,1
+2026-09-26,Aceite de oliva,Alimentos,8.5,0,72
+2026-09-26,Arroz 5kg,Alimentos,6.0,0,108
+2026-09-26,Cafe molido,Alimentos,4.2,0,54
+2026-09-26,Detergente,Limpieza,5.0,0,35
+2026-09-26,Jabon,Limpieza,1.2,0,51
+2026-09-26,Sarten,Hogar,18.7,1,10
+2026-09-26,Olla grande,Hogar,35.0,0,1
+2026-09-26,Licuadora,Electro,60.0,0,3
+2026-09-27,Aceite de oliva,Alimentos,8.5,0,76
+2026-09-27,Arroz 5kg,Alimentos,6.0,0,117
+2026-09-27,Cafe molido,Alimentos,3.57,1,93
+2026-09-27,Detergente,Limpieza,5.0,0,35
+2026-09-27,Jabon,Limpieza,1.2,0,54
+2026-09-27,Sarten,Hogar,22.0,0,4
+2026-09-27,Olla grande,Hogar,35.0,0,0
+2026-09-27,Licuadora,Electro,60.0,0,2
+2026-09-28,Aceite de oliva,Alimentos,8.5,0,59
+2026-09-28,Arroz 5kg,Alimentos,6.0,0,88
+2026-09-28,Cafe molido,Alimentos,4.2,0,41
+2026-09-28,Detergente,Limpieza,5.0,0,25
+2026-09-28,Jabon,Limpieza,1.2,0,31
+2026-09-28,Sarten,Hogar,22.0,0,4
+2026-09-28,Olla grande,Hogar,29.75,1,1
+2026-09-28,Licuadora,Electro,60.0,0,2
+2026-09-29,Aceite de oliva,Alimentos,8.5,0,54
+2026-09-29,Arroz 5kg,Alimentos,6.0,0,89
+2026-09-29,Cafe molido,Alimentos,4.2,0,51
+2026-09-29,Detergente,Limpieza,5.0,0,28
+2026-09-29,Jabon,Limpieza,1.2,0,43
+2026-09-29,Sarten,Hogar,22.0,0,2
+2026-09-29,Olla grande,Hogar,35.0,0,2
+2026-09-29,Licuadora,Electro,60.0,0,3
+2026-09-30,Aceite de oliva,Alimentos,8.5,0,57
+2026-09-30,Arroz 5kg,Alimentos,6.0,0,99
+2026-09-30,Cafe molido,Alimentos,4.2,0,59
+2026-09-30,Detergente,Limpieza,5.0,0,28
+2026-09-30,Jabon,Limpieza,1.02,1,49
+2026-09-30,Sarten,Hogar,22.0,0,2
+2026-09-30,Olla grande,Hogar,35.0,0,2
+2026-09-30,Licuadora,Electro,51.0,1,2
+2026-10-01,Aceite de oliva,Alimentos,8.5,0,61
+2026-10-01,Arroz 5kg,Alimentos,5.1,1,124
+2026-10-01,Cafe molido,Alimentos,4.2,0,50
+2026-10-01,Detergente,Limpieza,5.0,0,35
+2026-10-01,Jabon,Limpieza,1.2,0,50
+2026-10-01,Sarten,Hogar,22.0,0,2
+2026-10-01,Olla grande,Hogar,35.0,0,1
+2026-10-01,Licuadora,Electro,60.0,0,0
+2026-10-02,Aceite de oliva,Alimentos,8.5,0,60
+2026-10-02,Arroz 5kg,Alimentos,6.0,0,92
+2026-10-02,Cafe molido,Alimentos,4.2,0,61
+2026-10-02,Detergente,Limpieza,5.0,0,35
+2026-10-02,Jabon,Limpieza,1.2,0,38
+2026-10-02,Sarten,Hogar,22.0,0,3
+2026-10-02,Olla grande,Hogar,35.0,0,1
+2026-10-02,Licuadora,Electro,60.0,0,3

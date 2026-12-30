@@ -1,0 +1,31 @@
+name: vm3-prediccion
+services:
+  # Storage de modelos: guarda los archivos y dice cual version esta en produccion.
+  mlflow:
+    build: {context: ., dockerfile: mlflow.Dockerfile}
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000 --workers 1
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --artifacts-destination /mlflow/artefactos --serve-artifacts
+      --allowed-hosts "mlflow:5000,localhost:5000,127.0.0.1:5000,host.docker.internal:5000,${IP_PREDICCION}:5000"
+    environment:
+      MLFLOW_SERVER_ENABLE_JOB_EXECUTION: "false"  # no usamos tareas de fondo: ahorra memoria
+    ports: ["5000:5000"]
+    volumes: ["modelos:/mlflow"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  api-prediccion:
+    build: ../../servicio_prediccion
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      API_KEY: ${API_KEY}
+    ports: ["8000:8000"]
+    depends_on:
+      mlflow: {condition: service_healthy}
+    restart: unless-stopped
+volumes:
+  modelos:

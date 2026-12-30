@@ -1,0 +1,70 @@
+name: vm2-retrain
+services:
+  api-retrain:
+    build: ../../servicio_retrain
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${IP_DATOS}:5432/${POSTGRES_DB}
+      MLFLOW_TRACKING_URI: http://${IP_PREDICCION}:5000
+      URL_PREDICCION: http://${IP_PREDICCION}:8000
+      API_KEY: ${API_KEY}
+    ports: ["8001:8001"]
+    volumes: ["../../datos:/datos:ro"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    restart: unless-stopped
+
+  airflow:
+    image: apache/airflow:3.4.1
+    # "standalone" levanta todo Airflow en un contenedor: ideal para laboratorio, no para una empresa.
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        python -c 'import json,os; json.dump({"admin": os.environ["CLAVE_ADMIN"]}, open("/opt/airflow/claves.json","w"))'
+        exec /entrypoint airflow standalone
+    environment:
+      CLAVE_ADMIN: ${AIRFLOW_PASSWORD}
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: admin:admin
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE: /opt/airflow/claves.json
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__PARALLELISM: "2"  # pocos procesos = menos memoria
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: ${ZONA_HORARIA}
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_JWT_SECRET}
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/estado/airflow.db
+      AIRFLOW_CONN_SMTP_DEFAULT: >-
+        {"conn_type":"smtp","host":"${SMTP_HOST}","port":${SMTP_PORT},
+        "login":"${SMTP_USER}","password":"${SMTP_PASSWORD}",
+        "extra":{"disable_ssl":${SMTP_SIN_CIFRADO},"disable_tls":${SMTP_SIN_CIFRADO}}}
+      IP_DATOS: ${IP_DATOS}
+      IP_PREDICCION: ${IP_PREDICCION}
+      URL_RETRAIN: http://api-retrain:8001
+      URL_PREDICCION: http://${IP_PREDICCION}:8000
+      API_KEY: ${API_KEY}
+      CORREOS_ALERTA: ${CORREOS_ALERTA}
+      CORREO_REMITENTE: ${SMTP_USER:-airflow@example.com}
+      ZONA_HORARIA: ${ZONA_HORARIA}
+      HORARIO_RETRAIN: ${HORARIO_RETRAIN}
+    ports: ["8080:8080"]
+    volumes:
+      - ./dags:/opt/airflow/dags:ro
+      - estado_airflow:/opt/airflow/estado
+      - logs_airflow:/opt/airflow/logs
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      permisos: {condition: service_completed_successfully}
+    restart: unless-stopped
+
+  # Los volumenes nacen siendo de root; Airflow corre como usuario 50000.
+  permisos:
+    image: apache/airflow:3.4.1
+    user: "0"
+    entrypoint: ["chown", "-R", "50000:0", "/estado", "/logs"]
+    volumes: ["estado_airflow:/estado", "logs_airflow:/logs"]
+
+  # Buzon de pruebas: atrapa los correos de alerta sin enviarlos a nadie.
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["8025:8025"]
+    restart: unless-stopped
+volumes:
+  estado_airflow:
+  logs_airflow:
