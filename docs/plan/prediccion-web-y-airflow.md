@@ -197,7 +197,7 @@ La parte de Infraestructura ya hizo esta demostración en las tres máquinas. [A
 
 ## Tarea 10: recibe las alertas en un correo real
 
-Hasta ahora las alertas solo llegan al buzón de pruebas. **El envío por Gmail no se ha probado.**
+Hasta ahora las alertas solo llegan al buzón de pruebas. **Todavía no hemos probado el envío por Gmail.**
 
 1. Crea una [contraseña de aplicación de Google](https://support.google.com/accounts/answer/185833). No sirve tu clave normal, y necesitas tener activada la verificación en dos pasos.
 2. Cambia estas líneas en tu `.env`:

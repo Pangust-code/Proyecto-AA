@@ -4,9 +4,9 @@ La infraestructura ya está hecha y probada. Falta trabajar el modelo, los datos
 
 | Quién | Parte | Estado | Plan |
 |---|---|---|---|
-| [Claudio](https://github.com/Pangust-code) | **Infraestructura:** Docker, máquinas virtuales, GNS3 y demostración de falla | Terminado, queda integrar | [Ver plan](infraestructura.md) |
-| [Alex](https://github.com/kennypallchizaca-coder) | **Datos:** PostgreSQL, reentrenamiento y cuadernos 01 y 02 | Por hacer | [Ver plan](datos-y-reentrenamiento.md) |
-| [Cynthia](https://github.com/CinthyLu) | **Predicción:** API, página web, MLflow, Airflow y cuaderno 03 | Por hacer | [Ver plan](prediccion-web-y-airflow.md) |
+| [Daniel Guanga](https://github.com/Pangust-code) | **Infraestructura:** Docker, máquinas virtuales, GNS3 y demostración de falla | Terminado, queda integrar | [Ver plan](infraestructura.md) |
+| [Alex Pallchizaca](https://github.com/kennypallchizaca-coder) | **Datos:** PostgreSQL, reentrenamiento y cuadernos 01 y 02 | Por hacer | [Ver plan](datos-y-reentrenamiento.md) |
+| [Cynthia Ramon](https://github.com/CinthyLu) | **Predicción:** API, página web, MLflow, Airflow y cuaderno 03 | Por hacer | [Ver plan](prediccion-web-y-airflow.md) |
 
 El reparto se puede cambiar. Para intercambiar partes, cambien los nombres en esta tabla y en la línea **Responsable** de cada plan: el resto habla de Infraestructura, Datos y Predicción, no de personas.
 

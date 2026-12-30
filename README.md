@@ -1,6 +1,10 @@
+<img src="docs/logo-ups.png" alt="Universidad Politécnica Salesiana, Ecuador" width="380">
+
 # Proyecto AA: predicción de stock con reentrenamiento automático
 
 El sistema predice cuántas unidades de cada producto conviene tener, vuelve a entrenar el modelo solo y lo cambia únicamente cuando mejora. Funciona en una sola PC con Docker y también repartido en tres máquinas virtuales unidas con GNS3.
+
+**Integrantes:** Daniel Guanga, Alex Pallchizaca y Cynthia Ramon.
 
 ## Por dónde empezar
 

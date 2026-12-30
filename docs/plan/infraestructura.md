@@ -1,6 +1,6 @@
 # Plan de Infraestructura: Docker, máquinas virtuales y GNS3
 
-**Responsable:** [Claudio](https://github.com/Pangust-code)
+**Responsable:** [Daniel](https://github.com/Pangust-code)
 
 **Tu parte está terminada.** Queda ayudar a los demás a arrancar, pasar su trabajo a las tres máquinas y presentar.
 
@@ -23,7 +23,7 @@
 
 ### 2. Pasar el trabajo del equipo a las máquinas
 
-Hazlo cuando los cambios ya estén unidos a `main`. **Este procedimiento todavía no se ha probado**, así que hazlo unos días antes de presentar. Antes, apaga las tres máquinas y crea en VirtualBox una instantánea de cada una, para poder volver atrás.
+Hazlo cuando los cambios ya estén unidos a `main`. **Todavía no hemos probado este procedimiento**, así que hazlo unos días antes de presentar. Antes, apaga las tres máquinas y crea en VirtualBox una instantánea de cada una, para poder volver atrás.
 
 En cada máquina, descarga el repositorio y reutiliza las claves que ya tenía:
 
@@ -58,7 +58,7 @@ La base y los modelos deberían conservarse, porque Docker los guarda fuera de l
 
 ### 4. Opcional: repartir las máquinas en dos PC
 
-El profesor lo propuso como un paso más. Pon vm2 en una PC, y vm1 y vm3 en la otra. En cada GNS3, une el hub a un nodo **Cloud** con la tarjeta Ethernet física, y conecta las PC por cable. No se ha probado.
+El profesor lo propuso como un paso más. Pon vm2 en una PC, y vm1 y vm3 en la otra. En cada GNS3, une el hub a un nodo **Cloud** con la tarjeta Ethernet física, y conecta las PC por cable. No lo hemos probado.
 
 ## Preguntas que te pueden hacer
 
